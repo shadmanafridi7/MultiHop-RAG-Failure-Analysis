@@ -1,0 +1,40 @@
+{
+  "system": "baseline",
+  "split": "eval",
+  "n": 240,
+  "generated": true,
+  "config": {
+    "seed": 42,
+    "eval_per_type": 60,
+    "dev_per_type": 20,
+    "near_duplicate_jaccard": 0.6,
+    "chunk_tokens": 200,
+    "chunk_overlap_tokens": 50,
+    "embed_model": "models/bge-small-en-v1.5",
+    "rerank_model": "models/ms-marco-MiniLM-L6-v2",
+    "llm_model": "deepseek-flash",
+    "llm_base_url": "https://api.deepseek.com",
+    "llm_workers": 8,
+    "llm_max_new_calls": 600,
+    "price_input_miss": 0.15,
+    "price_input_hit": 0.003,
+    "price_output": 0.6,
+    "embed_query_prefix": "Represent this sentence for searching relevant passages: ",
+    "bm25_top_n": 100,
+    "dense_top_n": 100,
+    "rrf_k": 60,
+    "rerank_candidates": 50,
+    "context_k": 8,
+    "report_ks": [
+      2,
+      4,
+      6,
+      8,
+      10
+    ],
+    "decompose_max_tokens": 160,
+    "max_new_tokens": 32,
+    "evidence_coverage_threshold": 0.5,
+    "bootstrap_samples": 10000
+  }
+}
