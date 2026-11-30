@@ -1,0 +1,11 @@
+# Tested with Python 3.14.3 on macOS (Apple M4).
+torch==2.15.0
+transformers==5.24.1
+sentence-transformers==6.3.0
+tokenizers==0.23.3
+huggingface-hub==2.5.0
+rank-bm25==0.2.2
+numpy==2.5.5
+matplotlib==3.11.2
+reportlab==5.1.2
+pytest==9.2.0

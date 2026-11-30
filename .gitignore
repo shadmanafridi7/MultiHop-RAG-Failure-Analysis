@@ -1,0 +1,11 @@
+.env
+.venv/
+models/
+data/raw/
+data/processed/chunks_*.jsonl
+data/processed/embeddings_*.npy
+data/download.log
+__pycache__/
+.pytest_cache/
+*.part
+.DS_Store
