@@ -1,0 +1,12 @@
+question_type,outcome,failure_type,questions
+comparison_query,correct,,14
+comparison_query,correct_despite_incomplete_retrieval,,5
+comparison_query,generation_failure,G2_wrong_judgement,1
+inference_query,correct,,13
+inference_query,correct_despite_incomplete_retrieval,,7
+null_query,correct,,20
+temporal_query,correct,,9
+temporal_query,correct_despite_incomplete_retrieval,,2
+temporal_query,generation_failure,G1_false_abstention,5
+temporal_query,retrieval_failure,R2_wrong_passage,2
+temporal_query,retrieval_failure,R2b_passage_not_candidate,2

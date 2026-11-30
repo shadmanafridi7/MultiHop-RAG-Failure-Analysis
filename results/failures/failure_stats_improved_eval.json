@@ -1,0 +1,27 @@
+{
+  "outcomes": {
+    "correct": 125,
+    "retrieval_failure": 37,
+    "correct_despite_incomplete_retrieval": 70,
+    "generation_failure": 8
+  },
+  "failure_types": {
+    "R1_document_crowded_out": 10,
+    "R2_wrong_passage": 12,
+    "R2b_passage_not_candidate": 6,
+    "G2_wrong_judgement": 3,
+    "G1_false_abstention": 4,
+    "R3_candidate_miss": 9,
+    "G3_wrong_answer": 1
+  },
+  "missing_evidence_sentences_by_stage": {
+    "R1_document_crowded_out": 53,
+    "R2_wrong_passage": 80,
+    "R2b_passage_not_candidate": 23,
+    "R3_candidate_miss": 16
+  },
+  "evidence_sentences_total": 482,
+  "answerable_questions": 180,
+  "mean_distinct_docs_in_context": 3.8777777777777778,
+  "questions_with_one_doc_filling_5_or_more_slots": 23
+}

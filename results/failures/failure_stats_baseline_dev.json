@@ -1,0 +1,30 @@
+{
+  "outcomes": {
+    "correct_despite_incomplete_retrieval": 18,
+    "retrieval_failure": 31,
+    "correct": 28,
+    "generation_failure": 3
+  },
+  "failure_types": {
+    "R1_document_crowded_out": 23,
+    "R3_candidate_miss": 4,
+    "R2_wrong_passage": 2,
+    "G1_false_abstention": 3,
+    "R2b_passage_not_candidate": 2
+  },
+  "missing_evidence_sentences_by_stage": {
+    "R2_wrong_passage": 22,
+    "R1_document_crowded_out": 39,
+    "R2b_passage_not_candidate": 5,
+    "R3_candidate_miss": 4
+  },
+  "evidence_sentences_total": 142,
+  "answerable_questions": 60,
+  "mean_distinct_docs_in_context": 2.45,
+  "questions_with_one_doc_filling_5_or_more_slots": 46,
+  "subquery_counterfactual": {
+    "R1_sentences": 39,
+    "in_top8_under_some_subquery": 38,
+    "in_top3_under_some_subquery": 35
+  }
+}
