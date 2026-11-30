@@ -1,0 +1,1408 @@
+[
+  {
+    "qid": "q1636",
+    "system": "baseline",
+    "question_type": "comparison_query",
+    "question": "Does 'The New York Times' article suggest that Connor Bedard has the potential to dominate in the NHL due to his performance in junior hockey, while the 'Yardbarker' article credits Dean Evason with developing several players into NHL stalwarts, indicating a difference in the factors contributing to NHL success?",
+    "gold_answer": "Yes",
+    "prediction": "Insufficient information",
+    "correct": 0,
+    "outcome": "retrieval_failure",
+    "failure_type": "R1_document_crowded_out",
+    "n_evidence": 2,
+    "n_evidence_missing": 1,
+    "retrieval_incomplete": 1,
+    "distinct_docs_in_context": 1,
+    "max_chunks_from_one_doc": 8,
+    "evidence": [
+      {
+        "source": "The New York Times",
+        "published": "2023-11-17",
+        "title": "He’s Hockey’s Brightest Young Star. This Is What Makes His Shot So Special.",
+        "doc_id": 102,
+        "fact": "“It’s not the NHL that he was playing in the last few years,” Davidson said, “but the level of performance and how he could control a game and dominate a game in junior — it indicated he was going to be able to do that at some point in the NHL.",
+        "in_context": true,
+        "rank_bm25": 2,
+        "rank_dense": 2,
+        "rank_fused": 1,
+        "rank_final": 1,
+        "rank_under_subquery": 1,
+        "best_subquery": "The New York Times Connor Bedard potential dominate NHL junior hockey performance"
+      },
+      {
+        "source": "Yardbarker",
+        "published": "2023-11-27",
+        "title": "Wild fire HC Dean Evason, hire John Hynes as replacement",
+        "doc_id": 340,
+        "fact": "There, he helped guide more than a few future NHL stalwarts — namely Mattias Ekholm, Ryan Ellis, Filip Forsberg, Calle Järnkrok, Viktor Arvidsson, and Kevin Fiala, among many others.",
+        "in_context": false,
+        "rank_bm25": 3,
+        "rank_dense": 51,
+        "rank_fused": 16,
+        "rank_final": 49,
+        "missing_stage": "R1_document_crowded_out",
+        "rank_under_subquery": 1,
+        "best_subquery": "Yardbarker Dean Evason developing players NHL stalwarts"
+      }
+    ],
+    "context": [
+      {
+        "rank": 1,
+        "chunk_id": 1824,
+        "doc_id": 102,
+        "source": "The New York Times",
+        "published": "2023-11-17",
+        "title": "He’s Hockey’s Brightest Young Star. This Is What Makes His Shot So Special.",
+        "score": 2.7877,
+        "text": "“Ten, 12 games in, he’s really figuring things out and realizes — why sit back and let things come to him? Go get it.”\n\nNone of this is surprising to anyone involved. Bedard doesn’t show it if he impresses himself. And as grateful as the Blackhawks are to have drafted Bedard, this is what they expected. This is why teams lined up to take losses last season.\n\n“It’s not the NHL that he was playing in the last few years,” Davidson said, “but the level of performance and how he could control a game and dominate a game in junior — it indicated he was going to be able to do that at some point in the NHL. You just never how quickly.\n\n“It’s a big adjustment, especially when you’re playing against men and being focused on by the other team every single night."
+      },
+      {
+        "rank": 2,
+        "chunk_id": 1823,
+        "doc_id": 102,
+        "source": "The New York Times",
+        "published": "2023-11-17",
+        "title": "He’s Hockey’s Brightest Young Star. This Is What Makes His Shot So Special.",
+        "score": 2.5506,
+        "text": "You are in the NHL, so everyone is a pretty good player and you’re able to create using more than just yourself. I think he’s figured that out.”\n\nBedard found more success on the Blackhawks’ last road trip. He left Chicago with five goals in 11 games and returned from Florida with nine goals in 13 games, scoring twice against the Tampa Bay Lightning and again against the Panthers.\n\nBedard wasn’t so reliant on teammates on those goals, either. They were more about the work he’s putting in on the other side of the puck.\n\n“Even in practice, we’ve talked to him about maybe tracking harder and attacking pucks on the forecheck and showing him a couple clips,” Richardson said. “Ten, 12 games in, he’s really figuring things out and realizes — why sit back and let things come to him? Go get it.”\n\nNone of this is surprising to anyone involved."
+      },
+      {
+        "rank": 3,
+        "chunk_id": 1813,
+        "doc_id": 102,
+        "source": "The New York Times",
+        "published": "2023-11-17",
+        "title": "He’s Hockey’s Brightest Young Star. This Is What Makes His Shot So Special.",
+        "score": 2.4512,
+        "text": "If there’s one thing Nick Quinn wants people to know about “The Bedard,” it’s that it isn’t just some natural gift.\n\n“I can tell you firsthand it didn’t happen by accident. Connor’s worked on this since he was little,” said Quinn, an NHL skills coach who has worked with Bedard each summer for several years.\n\nIf there’s another, it’s how hard Bedard’s shot is to defend because he doesn’t show you he’s preparing for it.\n\n“As replicated in so many other areas of Connor’s game, it’s the deception and elite multi-tasking that catches opponents off guard,” Quinn said. “Connor’s ability to create deception and change the shot angle at top speed is like very few I’ve ever seen. The multi-tasking involved with attempting these shots at top speed is far beyond most player’s capabilities.”"
+      },
+      {
+        "rank": 4,
+        "chunk_id": 1822,
+        "doc_id": 102,
+        "source": "The New York Times",
+        "published": "2023-11-17",
+        "title": "He’s Hockey’s Brightest Young Star. This Is What Makes His Shot So Special.",
+        "score": 2.2774,
+        "text": "While goalies are trying to figure out Bedard, he’s been putting in the time to do the same with them. For one, he learned to utilize his teammates more. He accumulated plenty of shots on net early in the season, but they were often from distance and more individualistic chances. Then, he scored his first NHL goal on a wraparound and his next three goals off passes from teammates.\n\nAdvertisement\n\n“Look, I’m sure he’ll figure out the one-on-one and how to score that way or create chances that way,” Blackhawks general manager Kyle Davidson said. “There is also an element of working off your teammates. You are in the NHL, so everyone is a pretty good player and you’re able to create using more than just yourself. I think he’s figured that out.”\n\nBedard found more success on the Blackhawks’ last road trip."
+      },
+      {
+        "rank": 5,
+        "chunk_id": 1814,
+        "doc_id": 102,
+        "source": "The New York Times",
+        "published": "2023-11-17",
+        "title": "He’s Hockey’s Brightest Young Star. This Is What Makes His Shot So Special.",
+        "score": 2.0857,
+        "text": "“Connor’s ability to create deception and change the shot angle at top speed is like very few I’ve ever seen. The multi-tasking involved with attempting these shots at top speed is far beyond most player’s capabilities.”\n\nAnother shooting coach, who requested anonymity for this story because he works for another NHL club, pointed to Bedard’s hands and legs.\n\n“What’s really interesting is how high and left he can get his top hand,” the coach said. “So many players pull the puck in but can’t get the puck to release from under their body. His footwork is so underrated in that aspect. If you watch his front leg, at times it’s literally in the air at release — most have their back leg in the air at release. When he transfers his weight, he actually clears space for his hands to get tighter because he’s not afraid to actually lunge into the shot.”"
+      },
+      {
+        "rank": 6,
+        "chunk_id": 1821,
+        "doc_id": 102,
+        "source": "The New York Times",
+        "published": "2023-11-17",
+        "title": "He’s Hockey’s Brightest Young Star. This Is What Makes His Shot So Special.",
+        "score": 1.836,
+        "text": "Söderblom and Petr Mrazek have faced more shots from Bedard than any NHL goalies this season. The challenge for them is that Bedard doesn’t just shoot one way. He’s unpredictable.\n\n“When you have that type of shot, quick release, moves his body and shifts angles on the puck, it makes it harder on the goalies,” Söderblom said. “You just saw the two goals (on Sunday against the Florida Panthers), both were quick releases. He finds that open net. He’s a pure goal scorer. It’s fun to have on the team and face him every day and see him take steps, too.”\n\nWhile goalies are trying to figure out Bedard, he’s been putting in the time to do the same with them. For one, he learned to utilize his teammates more."
+      },
+      {
+        "rank": 7,
+        "chunk_id": 1818,
+        "doc_id": 102,
+        "source": "The New York Times",
+        "published": "2023-11-17",
+        "title": "He’s Hockey’s Brightest Young Star. This Is What Makes His Shot So Special.",
+        "score": 1.4409,
+        "text": "Patrick Kane would stay out with the young guys, including Alex DeBrincat, well after practice to play shooting games. But even they had a limit.\n\nBedard doesn’t have much of a limit. It’s common for him to be on the ice an hour after practice taking shots from all over the ice. He even got a few other rookies, especially defenseman Kevin Korchinski, to join him on a regular basis. As the media waits for Bedard at his dressing room stall for interviews, he shoots and shoots and shoots.\n\nAdvertisement\n\nBlackhawks coach Luke Richardson has been around long enough to see that in a few other special players.\n\n“I know Jaromir Jagr did this for a long time,” Richardson said. “Even at the end of his career — and he skated around and he had the weights around the bottom of his ankles, practiced full practices like that. It’s happened. That’s their life."
+      },
+      {
+        "rank": 8,
+        "chunk_id": 1812,
+        "doc_id": 102,
+        "source": "The New York Times",
+        "published": "2023-11-17",
+        "title": "He’s Hockey’s Brightest Young Star. This Is What Makes His Shot So Special.",
+        "score": 1.3441,
+        "text": "“He believes that ‘Hey, f— it, the puck is only two and a half inches wide, I can put it wherever I want.'”\n\nToday, Turk would take Bedard’s shot against anyone’s.\n\nAdvertisement\n\n“On a shot release basis only, if I had to bet on who could get the puck off the quickest, with the most deception, with optimal speed, power and accuracy based on a starting point to a finishing point, I’m picking Connor Bedard over Auston Matthews,” Turk said. “And I’m not taking anything away from Auston. It’s just a little bit different because one’s a righty, one’s a lefty and one’s got a little bit of a higher-angle pull-in change.”\n\nIf there’s one thing Nick Quinn wants people to know about “The Bedard,” it’s that it isn’t just some natural gift."
+      }
+    ],
+    "subqueries": [
+      "The New York Times Connor Bedard potential dominate NHL junior hockey performance",
+      "Yardbarker Dean Evason developing players NHL stalwarts"
+    ],
+    "oracle_prediction": "Yes",
+    "headline": "One article takes all eight context slots",
+    "cause": "Both first-stage retrievers find both passages (the Yardbarker sentence is BM25 rank 3, fused rank 16), so the loss happens at selection. The re-ranker scores each chunk against the whole two-part question. Chunks of the New York Times Bedard profile match the first clause closely and all score high; the Yardbarker sentence matches only the second clause and falls to rank 49. With no notion of coverage, the top 8 is eight chunks of one document, so the second half of the comparison cannot be checked and the model abstains. Given both passages it answers correctly. Re-ranked against its own sub-question instead, the missed passage moves to rank 1."
+  },
+  {
+    "qid": "q2454",
+    "system": "baseline",
+    "question_type": "comparison_query",
+    "question": "Does the 'FOX News - Lifestyle' article featuring Pastor Jesse Bradley suggest that faith in God holds a different value for America's future compared to the value of God depicted in the 'Polygon' article discussing 'Preacher (comic book and TV adaptation)'?",
+    "gold_answer": "Yes",
+    "prediction": "Insufficient information",
+    "correct": 0,
+    "outcome": "retrieval_failure",
+    "failure_type": "R1_document_crowded_out",
+    "n_evidence": 2,
+    "n_evidence_missing": 1,
+    "retrieval_incomplete": 1,
+    "distinct_docs_in_context": 2,
+    "max_chunks_from_one_doc": 7,
+    "evidence": [
+      {
+        "source": "FOX News - Lifestyle",
+        "published": "2023-09-26",
+        "title": "'In God We Trust' essential to America's future as national faith appears to wane, says Washington pastor",
+        "doc_id": 501,
+        "fact": "\"Abiding with God goes beyond and is more valuable than money, technology and entertainment,\" said Pastor Bradley, in a series of thoughtful comments when asked to tackle the state of America’s relationship with God.",
+        "in_context": true,
+        "rank_bm25": 1,
+        "rank_dense": 2,
+        "rank_fused": 1,
+        "rank_final": 1,
+        "rank_under_subquery": 1,
+        "best_subquery": "FOX News Lifestyle Pastor Jesse Bradley faith in God America's future"
+      },
+      {
+        "source": "Polygon",
+        "published": "2023-11-15",
+        "title": "The best surprise vampires in things you did not expect to see vampires",
+        "doc_id": 453,
+        "fact": "Preacher, the comic book by Garth Ennis and Steve Dillon — and its subsequent TV adaptation from Sam Catlin, Evan Goldberg, and Seth Rogen — starts with the basic assumption that God is real, and has walked out on the job.",
+        "in_context": false,
+        "rank_bm25": 10,
+        "rank_dense": 39,
+        "rank_fused": 22,
+        "rank_final": 47,
+        "missing_stage": "R1_document_crowded_out",
+        "rank_under_subquery": 1,
+        "best_subquery": "Polygon Preacher comic book TV adaptation value of God"
+      }
+    ],
+    "context": [
+      {
+        "rank": 1,
+        "chunk_id": 7824,
+        "doc_id": 501,
+        "source": "FOX News - Lifestyle",
+        "published": "2023-09-26",
+        "title": "'In God We Trust' essential to America's future as national faith appears to wane, says Washington pastor",
+        "score": 4.8715,
+        "text": "Trust in God has been a foundational principle of the United States since the days of colonial settlement.\n\nThe phrase \"In God We Trust\" has been an official statement of national faith since the Civil War and the official motto of the United States since 1956.\n\nIt remains just as essential today as the United States faces cultural upheaval with numerous signs that faith is waning, Pastor Jesse Bradley of Grace Community Church in Auburn, Washington, near Seattle, told Fox News Digital this week.\n\nWASHINGTON PASTOR ACKNOWLEDGES THE PAIN OF PUTDOWNS AGAINST THE CHRISTIAN FAITH: ‘ASK GOD FOR COURAGE’\n\n\"Abiding with God goes beyond and is more valuable than money, technology and entertainment,\" said Pastor Bradley, in a series of thoughtful comments when asked to tackle the state of America’s relationship with God.\n\n\"The soul of a nation is the core, the essence and the deepest part of a country,\" he said."
+      },
+      {
+        "rank": 2,
+        "chunk_id": 7826,
+        "doc_id": 501,
+        "source": "FOX News - Lifestyle",
+        "published": "2023-09-26",
+        "title": "'In God We Trust' essential to America's future as national faith appears to wane, says Washington pastor",
+        "score": 4.6984,
+        "text": "\"Closeness with God is reflected and expressed in our relationships, the laws of the land, and morality.\" - Pastor Bradley\n\nTrust in God in recent decades appears to have been replaced by false idols of celebrity, technology and government.\n\n\"We have forsaken living water and created idols that can’t even hold water,\" said Pastor Bradley.\n\n\"America needs to come to her senses and realize the goodness of God.\"\n\nThere are numerous signs that individual welfare and social cohesion suffer as God becomes a part-time or non-existent guide in our lives and our nation.\n\n\"We can't compartmentalize God into one day, hour or place,\" said Pastor Bradley. \"This relationship with our Maker is 24-7, as God is the source of our strength, love, security and hope.\"\n\nMICHIGAN SIBLINGS REUNITE WITH THEIR 3-YEAR-OLD BROTHER AFTER HIS 6-MONTH HOSPITAL STAY FOR CANCER TREATMENT"
+      },
+      {
+        "rank": 3,
+        "chunk_id": 7828,
+        "doc_id": 501,
+        "source": "FOX News - Lifestyle",
+        "published": "2023-09-26",
+        "title": "'In God We Trust' essential to America's future as national faith appears to wane, says Washington pastor",
+        "score": 4.3051,
+        "text": "However, trust in God became encoded in both America's foundational spirit and foundational documents.\n\n\"We are all equal before God. Religion does not make someone better than another person.\" — Pastor Bradley\n\n\"We hold these truths to be self-evident, that all men are created equal, that they are endowed by their Creator with certain unalienable Rights, that among these are Life, Liberty and the pursuit of Happiness,\" reads the first principal listed in the Declaration of Independence.\n\nFAITH DILEMMA IN FOCUS: ‘IT’S SUNDAY AND I HAVEN'T GONE TO CHURCH — WHAT DO I DO?'\n\nFaith in God in the United States was not just a statement of religious faith, but a declaration of national identity and human equality.\n\nGod, the Creator in this case, was non-denominational — which itself became essential the principal of religious freedom in the United States.\n\n\"The motto doesn't nullify the freedom to choose faith."
+      },
+      {
+        "rank": 4,
+        "chunk_id": 7831,
+        "doc_id": 501,
+        "source": "FOX News - Lifestyle",
+        "published": "2023-09-26",
+        "title": "'In God We Trust' essential to America's future as national faith appears to wane, says Washington pastor",
+        "score": 4.275,
+        "text": "CLICK HERE TO SIGN UP FOR OUR LIFESTYLE NEWSLETTER\n\n\"In God We Trust\" on currency has been deemed constitutional in numerous rulings by the Supreme Court and lower courts.\n\nThe U.S. Congress voted to reaffirm \"In God We Trust\" as the national motto by a bote of 396-6 in 2011.\n\nBut faith in God today clearly faces challenges — with society at large likely suffering.\n\n\"I believe we are at a crossroads spiritually,\" said Pastor Bradley.\n\n\"God knows us completely and loves us perfectly. It’s good to have trust written on our currency, but what really matters is that it is written on our hearts.\"\n\nCLICK HERE TO GET THE FOX NEWS APP\n\n\"We have wandered away from God in countless ways, including idolatry, materialism, pride and hatred.\"\n\nHe added, \"May God have mercy on us in spite of our rebellion.\""
+      },
+      {
+        "rank": 5,
+        "chunk_id": 7825,
+        "doc_id": 501,
+        "source": "FOX News - Lifestyle",
+        "published": "2023-09-26",
+        "title": "'In God We Trust' essential to America's future as national faith appears to wane, says Washington pastor",
+        "score": 3.7982,
+        "text": "\"The soul of a nation is the core, the essence and the deepest part of a country,\" he said. \"Closeness with God is reflected and expressed in our relationships, the laws of the land, and morality. Real trust is essential in a vibrant relationship with the living God, not merely lip service.\"\n\nSurvey after survey, however, along with countless anecdotal examples, paint an unmistakable picture of an America growing less religious and more secular.\n\nThe United States, it appears, no longer trusts God.\n\nMany Americans and faith leaders believe the corresponding social decay, breakdowns of family, education, national heritage and basic science are the inevitable outfall of a society that’s lost its guiding light.\n\n\"Closeness with God is reflected and expressed in our relationships, the laws of the land, and morality.\" - Pastor Bradley\n\nTrust in God in recent decades appears to have been replaced by false idols of celebrity, technology and government."
+      },
+      {
+        "rank": 6,
+        "chunk_id": 7827,
+        "doc_id": 501,
+        "source": "FOX News - Lifestyle",
+        "published": "2023-09-26",
+        "title": "'In God We Trust' essential to America's future as national faith appears to wane, says Washington pastor",
+        "score": 3.3559,
+        "text": "\"This relationship with our Maker is 24-7, as God is the source of our strength, love, security and hope.\"\n\nMICHIGAN SIBLINGS REUNITE WITH THEIR 3-YEAR-OLD BROTHER AFTER HIS 6-MONTH HOSPITAL STAY FOR CANCER TREATMENT\n\n\"In God We Trust\" is not a uniquely Judeo-Christian American concept. Some form of it has been expressed by other cultures, nations and faiths throughout history.\n\nThe motto traces its roots to the Old Testament, the foundational text of Western Civilization.\n\n\"In God have I put my trust; I will not be afraid what man can do unto me,\" states Psalm 56:11. A substantially similar phrase appears in the Quran.\n\nHowever, trust in God became encoded in both America's foundational spirit and foundational documents.\n\n\"We are all equal before God. Religion does not make someone better than another person.\" — Pastor Bradley"
+      },
+      {
+        "rank": 7,
+        "chunk_id": 8887,
+        "doc_id": 569,
+        "source": "FOX News - Lifestyle",
+        "published": "2023-10-28",
+        "title": "Faith dilemma: How effective is positive thinking when life gets difficult? Pastor weighs in",
+        "score": 2.6804,
+        "text": "Pastor Jesse Bradley of Auburn, Washington runs Grace Community Church.\n\nHe's ministered to many, many people struggling with a variety of faith dilemmas and issues in their lives.\n\nIn this month of October 2023, as Americans grapple with a variety of issues, he addressed the notion of positive thinking — and shared with Fox News Digital what it would \"look like to change your thinking and shift in a new direction.\"\n\nWASHINGTON PASTOR, ONCE GRAVELY ILL, SHARES HOW ‘THE POWER OF THE SECOND THOUGHT’ TRANSFORMED HIS LIFE\n\nSaid Pastor Bradley, \"Psychologists report that we have in between 6,000 and 60,000 thoughts a day, based on the person and situation. The National Science Foundation shares that up to 80% of our first thoughts are not helpful, even destructive.\"\n\nWhat happens is that \"when life is difficult, we can become flooded with thoughts that are drenched in fear, worry, stress, selfishness, impurity, selfishness and lies."
+      },
+      {
+        "rank": 8,
+        "chunk_id": 7830,
+        "doc_id": 501,
+        "source": "FOX News - Lifestyle",
+        "published": "2023-09-26",
+        "title": "'In God We Trust' essential to America's future as national faith appears to wane, says Washington pastor",
+        "score": 2.6797,
+        "text": "Some reports indicate that the phrase \"In God We Trust\" was used by Pennsylvania troops in the American Revolution and again by the state’s soldiers in the Civil War.\n\n\"Then conquer we must/when our cause is just/and this be our motto/in God is our trust,\" Francis Scott Key wrote in the now largely unknown final stanza of the poem that became the National Anthem.\n\n\"I believe we are at a crossroads spiritually.\" — Pastor Bradley of Washington\n\nThe phrase first appeared on coins from the U.S. Mint in 1865 at the end of the Civil War.\n\n\"In God We Trust\" was added to paper currency in 1957, after it was made the official national motto.\n\nCLICK HERE TO SIGN UP FOR OUR LIFESTYLE NEWSLETTER\n\n\"In God We Trust\" on currency has been deemed constitutional in numerous rulings by the Supreme Court and lower courts.\n\nThe U.S."
+      }
+    ],
+    "subqueries": [
+      "FOX News Lifestyle Pastor Jesse Bradley faith in God America's future",
+      "Polygon Preacher comic book TV adaptation value of God"
+    ],
+    "oracle_prediction": "Yes",
+    "headline": "Second clause demoted by whole-question re-ranking",
+    "cause": "The Polygon passage about Preacher is found by the first stage (BM25 rank 10, fused rank 22) but re-ranked to 47. Seven of the eight slots go to the FOX News article, whose wording the question quotes at length ('faith', 'God', 'America's future'). The Polygon sentence shares little vocabulary with the question as a whole. This is selection failure, not an indexing or embedding failure: the model answers correctly when both passages are supplied. Re-ranked against its sub-question, the Polygon passage moves from 47 to rank 1."
+  },
+  {
+    "qid": "q0033",
+    "system": "baseline",
+    "question_type": "inference_query",
+    "question": "What company, recently reported by TechCrunch to have made significant profitability in the third quarter, has also faced criticism for not adequately preventing incidents and streamlining driver sign-ups, despite being aware of safety concerns since 2014 and introducing new app features to address them?",
+    "gold_answer": "Uber",
+    "prediction": "Insufficient information",
+    "correct": 0,
+    "outcome": "retrieval_failure",
+    "failure_type": "R1_document_crowded_out",
+    "n_evidence": 4,
+    "n_evidence_missing": 3,
+    "retrieval_incomplete": 1,
+    "distinct_docs_in_context": 2,
+    "max_chunks_from_one_doc": 7,
+    "evidence": [
+      {
+        "source": "TechCrunch",
+        "published": "2023-10-13",
+        "title": "Uber sexual assault survivors call for in-car cameras, tech upgrades",
+        "doc_id": 367,
+        "fact": "Hundreds of women have filed lawsuits against Uber claiming the company hasn’t done enough to prevent instances of sexual assault by drivers.",
+        "in_context": false,
+        "rank_bm25": 2,
+        "rank_dense": 28,
+        "rank_fused": 4,
+        "rank_final": 23,
+        "missing_stage": "R1_document_crowded_out",
+        "rank_under_subquery": 1,
+        "best_subquery": "company aware of safety concerns since 2014 new app features"
+      },
+      {
+        "source": "TechCrunch",
+        "published": "2023-10-13",
+        "title": "Uber sexual assault survivors call for in-car cameras, tech upgrades",
+        "doc_id": 367,
+        "fact": "The survivors in the joined lawsuit also allege that Uber’s “fast and shallow background checks” are substandard and designed to make it as easy as possible for drivers to sign up quickly.",
+        "in_context": false,
+        "rank_bm25": 37,
+        "rank_dense": 8,
+        "rank_fused": 7,
+        "rank_final": 38,
+        "missing_stage": "R1_document_crowded_out",
+        "rank_under_subquery": 2,
+        "best_subquery": "company criticism not adequately preventing incidents streamlining driver sign-ups"
+      },
+      {
+        "source": "TechCrunch",
+        "published": "2023-10-13",
+        "title": "Uber sexual assault survivors call for in-car cameras, tech upgrades",
+        "doc_id": 367,
+        "fact": "Uber has attempted to address sexual assaults by drivers — which the lawsuits claim Uber has known about since 2014 — through new safety features in its app, like a 911 button and the ability to share location with a friend.",
+        "in_context": false,
+        "rank_bm25": 2,
+        "rank_dense": 28,
+        "rank_fused": 4,
+        "rank_final": 23,
+        "missing_stage": "R1_document_crowded_out",
+        "rank_under_subquery": 1,
+        "best_subquery": "company aware of safety concerns since 2014 new app features"
+      },
+      {
+        "source": "TechCrunch",
+        "published": "2023-11-07",
+        "title": "Uber’s Q3 numbers include impressive profitability gains, slower-than-expected growth",
+        "doc_id": 337,
+        "fact": "In the third quarter, Uber generated $394 million in operating income and $219 million worth of net income.",
+        "in_context": true,
+        "rank_bm25": 36,
+        "rank_dense": 76,
+        "rank_fused": 14,
+        "rank_final": 4,
+        "rank_under_subquery": 2,
+        "best_subquery": "TechCrunch significant profitability third quarter company"
+      }
+    ],
+    "context": [
+      {
+        "rank": 1,
+        "chunk_id": 5624,
+        "doc_id": 337,
+        "source": "TechCrunch",
+        "published": "2023-11-07",
+        "title": "Uber’s Q3 numbers include impressive profitability gains, slower-than-expected growth",
+        "score": 3.4743,
+        "text": "Uber reported third-quarter earnings on Tuesday that show a profitable ride-hail and delivery company that’s chugging along in spite of slowing growth in some sectors.\n\nThe company reported revenue of $9.3 billion, an 11% increase year over year. Investors had expected Uber to report revenues of around $9.5 billion (FactSet, Refinitiv), meaning that despite the company’s growth, it fell short of estimates. Turning to profitability, Uber reported net income of $221 million in the third quarter, or 10 cents per share, compared with a net loss of $1.2 billion, or 61 cents per share, in the same quarter last year. Again, the company fell short of expectations that it would generate 12 cents in per-share profit.\n\nLooking ahead, Uber anticipates gross bookings of $36.5 billion to $37.5 billion, up just 6% at the top-end from its Q3 result."
+      },
+      {
+        "rank": 2,
+        "chunk_id": 5630,
+        "doc_id": 337,
+        "source": "TechCrunch",
+        "published": "2023-11-07",
+        "title": "Uber’s Q3 numbers include impressive profitability gains, slower-than-expected growth",
+        "score": 2.7125,
+        "text": "But while food delivery and scooting humans about town were profitable for Uber in the quarter, the final major portion of its business had a more lackluster quarter.\n\nFreight falls\n\nOne area that continues to drag on Uber is its freight business.\n\nWhile Uber’s ride-hailing and delivery business saw an uptick in gross bookings in the third quarter, Uber Freight experienced a 27% drop year-over-year. Revenue, as a result, had a similar fall.\n\nThe business unit reported revenue of $1.3 billion in the third quarter, a 27% drop from the same period last year. On a quarter-over-quarter basis, Uber Freight had a 1% gain in revenue.\n\nThe results don’t get any better once we turn to net income. On an adjusted basis, Uber Freight lost $13 million in the third quarter compared to a $1 million profit in the same quarter last year."
+      },
+      {
+        "rank": 3,
+        "chunk_id": 5631,
+        "doc_id": 337,
+        "source": "TechCrunch",
+        "published": "2023-11-07",
+        "title": "Uber’s Q3 numbers include impressive profitability gains, slower-than-expected growth",
+        "score": 2.1074,
+        "text": "The results don’t get any better once we turn to net income. On an adjusted basis, Uber Freight lost $13 million in the third quarter compared to a $1 million profit in the same quarter last year.\n\nUber said the dismal year-over-year revenue results for its freight business was driven by lower revenue per load and volume. Both are consequences of the challenging freight market cycle.\n\nUber Freight isn’t alone. Other more recent entrants to the freight and logistics industry such as Flexport and Convoy have struggled this year. In Convoy’s case, the business was forced to shut down with its assets gobbled up by Flexport.\n\nUber Freight continues to plug along, despite these economic headwinds. The question is whether Uber believes in the long-term income potential of freight.\n\nSo what?"
+      },
+      {
+        "rank": 4,
+        "chunk_id": 5629,
+        "doc_id": 337,
+        "source": "TechCrunch",
+        "published": "2023-11-07",
+        "title": "Uber’s Q3 numbers include impressive profitability gains, slower-than-expected growth",
+        "score": 2.0133,
+        "text": "So, Uber’s adjusted EBITDA rose from $516 million in aggregate to $1.09 billion in the third quarter of this year.\n\nOf course, adjusted EBITDA is to profit as hidden heels in men’s shoes are to height, so we’ll want some harder figures as well. In the third quarter, Uber generated $394 million in operating income and $219 million worth of net income. Mix in $966 million worth of positive operating cash flow, and Uber looks very healthy, given that all of the figures in this paragraph were improvements on its year-ago results.\n\nBut while food delivery and scooting humans about town were profitable for Uber in the quarter, the final major portion of its business had a more lackluster quarter.\n\nFreight falls\n\nOne area that continues to drag on Uber is its freight business."
+      },
+      {
+        "rank": 5,
+        "chunk_id": 5626,
+        "doc_id": 337,
+        "source": "TechCrunch",
+        "published": "2023-11-07",
+        "title": "Uber’s Q3 numbers include impressive profitability gains, slower-than-expected growth",
+        "score": 1.358,
+        "text": "For startups in the transport and on-demand sectors, Uber’s earnings are a regular informational zeitgeist. So let’s work to understand where Uber’s revenue came from in the third quarter, and how each of its top-line sources converted — or not — to bottom-line results.\n\nWhere did the money come from?\n\nIn the third quarter, Uber saw total bookings rise from $29.1 billion to $35.3 billion, a gain of around 21%. In business segment terms, Uber generated $17.9 billion in ride-hailing bookings (+31% year over year), and $16.1 billion worth of delivery bookings (+18%). Those key business groups at the company generated $5.1 billion and $2.9 billion in revenue, respectively, during the September quarter."
+      },
+      {
+        "rank": 6,
+        "chunk_id": 7966,
+        "doc_id": 514,
+        "source": "TechCrunch",
+        "published": "2023-10-22",
+        "title": "Tesla ‘digs its own grave with the Cybertruck,’ Convoy collapses and Rivian scores a win at Rebelle",
+        "score": 1.2235,
+        "text": "The first place finishers, driver Lillian Macaruso and navigator Alexandra Anderson, are both employees of Rivian.\n\nOK, Rebecca, back to you.\n\nTesla reported its third-quarter earnings this week, and once again, all eyes were on the automaker’s margins amid ongoing price cuts.\n\nTesla’s shares, which are priced more as a tech stock than as an automaker’s stock, were down after Q3 earnings. Investors were clearly feeling skittish after Tesla reported a gross margin of 17.9%, down from 25.1% in the same period last year. That’s also down from Q2’s margins of 18.2%. As a result, profits fell 44% to $1.85 billion in Q3 from the same year-ago period."
+      },
+      {
+        "rank": 7,
+        "chunk_id": 5628,
+        "doc_id": 337,
+        "source": "TechCrunch",
+        "published": "2023-11-07",
+        "title": "Uber’s Q3 numbers include impressive profitability gains, slower-than-expected growth",
+        "score": 0.3336,
+        "text": "The combined impact of those two items was 8 percentage points of growth.\n\nThe profit perspective\n\nFrom bookings to revenues to profits: How did the main portions of Uber’s business generate black ink?\n\nTurning to what Uber calls “segment adjusted EBITDA,” it’s not hard to see how the company managed to rack up more income in its most recent quarter. Ride-hailing adjusted profit rose to $1.29 billion, up 43% from $898 million in the year-ago quarter, while delivery saw its own profitability skyrocket from $181 million in Q3 2022 to $413 million in its most recent fiscal period.\n\nUber did spend more during Q3 2023 when compared to its Q3 2022 result, but the 5% gain in “Corporate G&A and Platform R&D” costs to $595 million was far less than the gains we saw above."
+      },
+      {
+        "rank": 8,
+        "chunk_id": 5627,
+        "doc_id": 337,
+        "source": "TechCrunch",
+        "published": "2023-11-07",
+        "title": "Uber’s Q3 numbers include impressive profitability gains, slower-than-expected growth",
+        "score": -0.36,
+        "text": "Those key business groups at the company generated $5.1 billion and $2.9 billion in revenue, respectively, during the September quarter.\n\nThere’s nuance to the revenue figures that we need to consider as the rule-changes in question do affect startups that operate in related categories. On the ride-hailing front, Uber told its investors that its Q3 2023 revenue was “negatively impacted by business model changes in some countries that classified certain sales and marketing costs as contra revenue by $161 million.” That was not the only legal change that led to Uber’s results changing shape. Under its delivery business results, the company added that its revenue result was “negatively impacted by business model changes that classified certain sales and marketing costs as contra revenue by $360 million.”\n\nThe combined impact of those two items was 8 percentage points of growth.\n\nThe profit perspective\n\nFrom bookings to revenues to profits: How did the main portions of Uber’s business generate black ink?"
+      }
+    ],
+    "subqueries": [
+      "TechCrunch significant profitability third quarter company",
+      "company criticism not adequately preventing incidents streamlining driver sign-ups",
+      "company aware of safety concerns since 2014 new app features"
+    ],
+    "oracle_prediction": "Uber",
+    "headline": "Bridge-entity question: the easy clause crowds out the others",
+    "cause": "The question describes one company through two articles. The third-quarter profitability clause matches the Q3 earnings article, which fills seven slots. The lawsuit article that carries three of the four evidence sentences is ranked 2 by BM25 and 4 after fusion for its first sentence, yet the re-ranker pushes it to rank 23. The model sees only half the description and abstains, although it identifies the company when given the passages. Under sub-query re-ranking the three lawsuit sentences rank 1 or 2."
+  },
+  {
+    "qid": "q2431",
+    "system": "baseline",
+    "question_type": "temporal_query",
+    "question": "After Sporting News reported on Liam Paro's ranking slip to 11th due to inactivity on November 30, 2023, did The Roar | Sports Writers Blog indicate a similar decline in ranking for Andy Murray in their December 19, 2023, article, consistent or inconsistent with Paro's situation as reported by Sporting News?",
+    "gold_answer": "Consistent",
+    "prediction": "Insufficient information",
+    "correct": 0,
+    "outcome": "retrieval_failure",
+    "failure_type": "R1_document_crowded_out",
+    "n_evidence": 2,
+    "n_evidence_missing": 1,
+    "retrieval_incomplete": 1,
+    "distinct_docs_in_context": 1,
+    "max_chunks_from_one_doc": 8,
+    "evidence": [
+      {
+        "source": "Sporting News",
+        "published": "2023-11-30",
+        "title": "Liam Paro responds to Shakur Stevenson sparring clip ahead of return vs. Montana Love",
+        "doc_id": 341,
+        "fact": "After previously being ranked number one in the division with the WBO, Paro is now 11th in line for a shot at the championship - a casualty of his inactivity.",
+        "in_context": true,
+        "rank_bm25": 1,
+        "rank_dense": 1,
+        "rank_fused": 1,
+        "rank_final": 1,
+        "rank_under_subquery": 1,
+        "best_subquery": "Sporting News Liam Paro ranking slip 11th inactivity November 30, 2023"
+      },
+      {
+        "source": "The Roar | Sports Writers Blog",
+        "published": "2023-12-19",
+        "title": "Tennis News: Kyrgios escalates beef with Becker, change ‘warrior’ Novak had to make, WTA criticised for charisma fail",
+        "doc_id": 342,
+        "fact": "Murray is trying to restart his momentum after a disappointing 2023 where he slipped to world No.42.",
+        "in_context": false,
+        "rank_bm25": 7,
+        "rank_dense": 33,
+        "rank_fused": 8,
+        "rank_final": 14,
+        "missing_stage": "R1_document_crowded_out",
+        "rank_under_subquery": 1,
+        "best_subquery": "The Roar | Sports Writers Blog Andy Murray ranking decline December 19, 2023"
+      }
+    ],
+    "context": [
+      {
+        "rank": 1,
+        "chunk_id": 5676,
+        "doc_id": 341,
+        "source": "Sporting News",
+        "published": "2023-11-30",
+        "title": "Liam Paro responds to Shakur Stevenson sparring clip ahead of return vs. Montana Love",
+        "score": 4.4235,
+        "text": "After previously being ranked number one in the division with the WBO, Paro is now 11th in line for a shot at the championship - a casualty of his inactivity.\n\n“The Prodigy” is confident one good performance can put him right back at the front of the queue.\n\n“I'm going to get my title shot,” he said\n\n“I've proved it time and time again that I belong at the top level and I intend to do that on December 9, too, and stamp my way into a world title into an opposite corner and win it when I get my shot.\n\n“2024, I want a busy year. I want to fight three times next year.\n\n“I've only had one round in two years. I missed the sport and it's lit a new fire in my belly.”\n\nWATCH: Paro vs. Love, live on DAZN"
+      },
+      {
+        "rank": 2,
+        "chunk_id": 5675,
+        "doc_id": 341,
+        "source": "Sporting News",
+        "published": "2023-11-30",
+        "title": "Liam Paro responds to Shakur Stevenson sparring clip ahead of return vs. Montana Love",
+        "score": 2.416,
+        "text": "Paro hopes to put a difficult run behind him and kick off a world title charge with an emphatic win on a big card.\n\n“I’ll just bring the fight to [Love], he likes a slow, controlled fight, a slow pace,” Paro said of the challenge which awaits in his return.\n\n“We've seen with the [Spark] fight, a bit of pressure and he folds, so bring the fight to him.\n\n“He's obviously weak in the head a little bit and actions speak louder than words, you've seen that in his fight.\n\n“So we're going to bring the fight to him. Smart pressure, smart boxing.\n\n“I honestly believe I'm better than him in every aspect, except wrestling.”\n\nAfter previously being ranked number one in the division with the WBO, Paro is now 11th in line for a shot at the championship - a casualty of his inactivity."
+      },
+      {
+        "rank": 3,
+        "chunk_id": 5672,
+        "doc_id": 341,
+        "source": "Sporting News",
+        "published": "2023-11-30",
+        "title": "Liam Paro responds to Shakur Stevenson sparring clip ahead of return vs. Montana Love",
+        "score": 1.908,
+        "text": "“I'm just going to get rounds in if we need him or if we fight another southpaw and that opportunity’s there, of course, it’d be a no brainer.\n\n“He's probably one of the best, if not the best, southpaw around.\n\n“If it's going to benefit me and my career, of course I'll get the work in.”\n\nParo’s is a career which has, unfortunately, stalled in 2023.\n\nAfter scoring a first-round knockout over Brock Jarvis last October, the Queenslander looked set for a big year.\n\nHe was lined up to face Robbie Davies Jnr in a headline slot in Liverpool in March before a routine CT scan picked up an unknown facial fracture, seeing the presiding commission rule him out.\n\nAfter that disappointment, the 27-year-old secured a long-awaited world title shot, against Regis Pregrais in New Orleans in June."
+      },
+      {
+        "rank": 4,
+        "chunk_id": 5674,
+        "doc_id": 341,
+        "source": "Sporting News",
+        "published": "2023-11-30",
+        "title": "Liam Paro responds to Shakur Stevenson sparring clip ahead of return vs. Montana Love",
+        "score": 1.6446,
+        "text": "“It tested me, it's seen how much I really did love the sport and how dedicated I was to it.\n\n“It was just a full reset. It relit the fire in my belly.\n\n“It's just good to be back and I definitely want to leave all that in the past and keep steamrolling forward.”\n\nNow back fit again, Paro faces Ohio’s Montana Love in San Francisco on December 9 (Dec. 10 in Australia) on the undercard to the WBC super lightweight title bout between Haney and Prograis.\n\nWATCH: Paro vs. Love, live on DAZN\n\nAussie fans will recognise Love as the man who lost via disqualification when he threw Stevie Spark out of the ring in frustration last October.\n\nParo hopes to put a difficult run behind him and kick off a world title charge with an emphatic win on a big card."
+      },
+      {
+        "rank": 5,
+        "chunk_id": 5669,
+        "doc_id": 341,
+        "source": "Sporting News",
+        "published": "2023-11-30",
+        "title": "Liam Paro responds to Shakur Stevenson sparring clip ahead of return vs. Montana Love",
+        "score": 1.4538,
+        "text": "Australian super lightweight contender Liam Paro says he’s got no time for “schoolyard bullsh*t” after being inadvertently caught in the middle of some classic boxing social media drama.\n\nA video of Paro sparring WBC lightweight champion Shakur Stevenson was circulated last week after the American sent it to Bill Haney, the father of former undisputed 135-pound champ, Devin.\n\nThe vision popped up while Stevenson was under-fire for his cautious performance in defeating Edwin De Los Santos, a fight which broke the record for the fewest punches landed over a 12-round contest.\n\nMORE: What Devin Haney's decision to vacate lightweight titles means for Gervonta Davis, Shakur Stevenson, Lomachenko, Kambosos and more\n\nIn the short clip, Stevenson gets the better of Paro and is much more active and aggressive than he was against De Los Santos.\n\n“That’s a video from 2019."
+      },
+      {
+        "rank": 6,
+        "chunk_id": 5673,
+        "doc_id": 341,
+        "source": "Sporting News",
+        "published": "2023-11-30",
+        "title": "Liam Paro responds to Shakur Stevenson sparring clip ahead of return vs. Montana Love",
+        "score": 1.4351,
+        "text": "After that disappointment, the 27-year-old secured a long-awaited world title shot, against Regis Pregrais in New Orleans in June.\n\nThis time it was an Achilles tendon issue which forced him to withdraw, sidelining him for an extended period and temporarily seeing him relocate to his hometown of Mackay.\n\n“Absolutely heartbreaking. There's no other words for it,” he said of the missed world title shot.\n\n“I was so devastated. At one stage, it felt like everything was coming to an end.\n\n“I've had a pretty smooth career until this year and two injuries, back-to-back, it definitely tested me mentally.\n\n“I went through hell and back. I was lucky I was around the right people, I was supported by my loved ones up home.\n\n“It tested me, it's seen how much I really did love the sport and how dedicated I was to it.\n\n“It was just a full reset."
+      },
+      {
+        "rank": 7,
+        "chunk_id": 5670,
+        "doc_id": 341,
+        "source": "Sporting News",
+        "published": "2023-11-30",
+        "title": "Liam Paro responds to Shakur Stevenson sparring clip ahead of return vs. Montana Love",
+        "score": 1.2213,
+        "text": "In the short clip, Stevenson gets the better of Paro and is much more active and aggressive than he was against De Los Santos.\n\n“That’s a video from 2019. It makes him look stupid, I believe,” Paro told Sporting News.\n\n“Someone in his camp has obviously leaked something out and it shows that it's obviously gotten to him.\n\n“But a 45-second clip of 240 minutes - we’ve sparred over 80 rounds - if that's your best thing, well, fair enough, so be it, if that helps you sleep at night, good on you.\n\n“It’s nothing for me, I'll take the free exposure from the little bitchiness going on, but I’ve just got my mind set on the job.\n\n“I'll just let my actions speak for me. I think it's just stress you don't need to put on yourself and get involved in."
+      },
+      {
+        "rank": 8,
+        "chunk_id": 5671,
+        "doc_id": 341,
+        "source": "Sporting News",
+        "published": "2023-11-30",
+        "title": "Liam Paro responds to Shakur Stevenson sparring clip ahead of return vs. Montana Love",
+        "score": 0.2906,
+        "text": "“I'll just let my actions speak for me. I think it's just stress you don't need to put on yourself and get involved in.\n\n“Boxing is a very mentally stressful sport as it is. So when I'm not boxing and fighting, I like to kick back and stick to myself.”\n\nParo, who, along with Stevenson, has sparred with the likes of Devin Haney and Rolly Romero over the course of several camps in Las Vegas, said he’d still work with him again if required.\n\n“We've always had nothing but respect for him and his camp,” he added.\n\n“I don't get involved in the sh*t. I think it's a bit of schoolyard bullsh*t.\n\n“I'm just going to get rounds in if we need him or if we fight another southpaw and that opportunity’s there, of course, it’d be a no brainer."
+      }
+    ],
+    "subqueries": [
+      "Sporting News Liam Paro ranking slip 11th inactivity November 30, 2023",
+      "The Roar | Sports Writers Blog Andy Murray ranking decline December 19, 2023"
+    ],
+    "oracle_prediction": "Insufficient information",
+    "headline": "Retrieval failure on top of a generation weakness",
+    "cause": "All eight slots hold chunks of the Liam Paro article; the Andy Murray sentence is at final rank 14 (fused rank 8). That alone forces the abstention. The oracle diagnostic shows a second, independent problem: even with both sentences the model abstains, apparently because judging whether two ranking stories are 'consistent' needs an inference that no excerpt states; the strict 'otherwise say insufficient' instruction may discourage it (not tested). Fixing retrieval alone is therefore not expected to be sufficient for this question. (Under a sub-query the Murray passage ranks 1.)"
+  },
+  {
+    "qid": "q2377",
+    "system": "baseline",
+    "question_type": "comparison_query",
+    "question": "Does the 'Sporting News' article suggest that \"Shohei Ohtani's contract\" will be more valuable than the terms mentioned for 'Lourdes Gurriel Jr.' in another 'Sporting News' report?",
+    "gold_answer": "Yes",
+    "prediction": "Insufficient information",
+    "correct": 0,
+    "outcome": "retrieval_failure",
+    "failure_type": "R2_wrong_passage",
+    "n_evidence": 2,
+    "n_evidence_missing": 2,
+    "retrieval_incomplete": 1,
+    "distinct_docs_in_context": 5,
+    "max_chunks_from_one_doc": 2,
+    "evidence": [
+      {
+        "source": "Sporting News",
+        "published": "2023-12-01",
+        "title": "Shohei Ohtani rumors tracker: Latest news, updates on Dodgers, Cubs & more as free agency short list emerges",
+        "doc_id": 426,
+        "fact": "The official details have not been reported, though the report indicated it will shatter Mike Trout's record 12-year, $426.5 million deal.",
+        "in_context": false,
+        "rank_bm25": 12,
+        "rank_dense": 63,
+        "rank_fused": 32,
+        "rank_final": 25,
+        "missing_stage": "R2_wrong_passage",
+        "rank_under_subquery": 16,
+        "best_subquery": "Sporting News Shohei Ohtani contract value"
+      },
+      {
+        "source": "Sporting News",
+        "published": "2023-12-23",
+        "title": "MLB free agency tracker: Live updates on news, rumors, signings and trades after 2023 Winter Meetings",
+        "doc_id": 422,
+        "fact": "According to ESPN's Jeff Passan, the deal is for $42 million over three years with a club option for a fourth year and an opt out after his second season with the club.",
+        "in_context": false,
+        "rank_bm25": 48,
+        "rank_dense": 65,
+        "rank_fused": 52,
+        "rank_final": null,
+        "missing_stage": "R2_wrong_passage",
+        "rank_under_subquery": 2,
+        "best_subquery": "Sporting News Lourdes Gurriel Jr. contract terms"
+      }
+    ],
+    "context": [
+      {
+        "rank": 1,
+        "chunk_id": 6792,
+        "doc_id": 422,
+        "source": "Sporting News",
+        "published": "2023-12-23",
+        "title": "MLB free agency tracker: Live updates on news, rumors, signings and trades after 2023 Winter Meetings",
+        "score": 3.2334,
+        "text": "I can say 100 percent that you, the Dodger organization and I share the same goal - to bring World Series parades to the streets of Los Angeles,\" Ohtani said in a statement.\n\nThe Los Angeles Dodgers have signed two-time American League Most Valuable Player Shohei Ohtani to a 10-year contract. pic.twitter.com/mggYwgp01i — Los Angeles Dodgers (@Dodgers) December 12, 2023\n\nOhtani to defer $680 million of $700 million Dodgers deal\n\nDate: Monday, Dec. 11\n\nSource: Fabian Ardaya, The Athletic\n\nAccording to The Athletic, Ohtani will defer a whopping $680 million of his $700 million contract from the Dodgers, receiving only $2 million per year.\n\nWhile it's important to note the deal will still count as $46 million annually toward the luxury tax thresholds for Los Angeles, Ohtani is still giving the organization much more flexibility than expected over the course of the deal."
+      },
+      {
+        "rank": 2,
+        "chunk_id": 6793,
+        "doc_id": 422,
+        "source": "Sporting News",
+        "published": "2023-12-23",
+        "title": "MLB free agency tracker: Live updates on news, rumors, signings and trades after 2023 Winter Meetings",
+        "score": 2.5993,
+        "text": "While it's important to note the deal will still count as $46 million annually toward the luxury tax thresholds for Los Angeles, Ohtani is still giving the organization much more flexibility than expected over the course of the deal.\n\nThe two-time MVP will receive $68 million per year, without interest, from 2034-43, making the present-day value of the contract much less than it originally appeared.\n\nMORE: Complete breakdown of Shohei Ohtani's Dodgers contract, by the minute\n\nGiants reportedly meet with Yamamoto\n\nDate: Monday, Dec. 11\n\nSource: Buster Olney, ESPN\n\nESPN's Buster Olney reports the Giants met with Japanese ace Yoshinobu Yamamoto on Sunday, Dec. 10.\n\nYamamoto is the biggest fish on the free-agent market right now, and he's being pursued by a handful of big-market teams including the Yankees and Dodgers."
+      },
+      {
+        "rank": 3,
+        "chunk_id": 6837,
+        "doc_id": 426,
+        "source": "Sporting News",
+        "published": "2023-12-01",
+        "title": "Shohei Ohtani rumors tracker: Latest news, updates on Dodgers, Cubs & more as free agency short list emerges",
+        "score": 1.6399,
+        "text": "Here's the latest on Ohtani's free agency pursuits.\n\nMORE: Projecting Shohei Ohtani's contract in free agency\n\nShohei Ohtani news: Latest updates, rumors for MLB free agency\n\nOhtani agrees to 10-year, $700 million deal with Dodgers\n\nDate: Saturday, Dec. 9\n\nShohei Ohtani announced Saturday that he has agreed to a contract with the Dodgers. It's a colossal 10-year, $700 million deal with \"significant deferrals,\" so while Los Angeles won't pay him $70 million per year, the franchise will be paying him beyond those 10 seasons.\n\nWhile rumors connected Ohtani to the Blue Jays on Friday, it's the Dodgers who hand him a record-shattering contract and pair the two-time MVP with two former MVPs in Mookie Betts and Freddie Freeman.\n\nOhtani not headed to Toronto, at his home in Southern California\n\nDate: Friday, Dec. 8"
+      },
+      {
+        "rank": 4,
+        "chunk_id": 7524,
+        "doc_id": 480,
+        "source": "Sporting News",
+        "published": "2023-11-27",
+        "title": "Shohei Ohtani rumors tracker: Latest news, updates on free agent's MLB future",
+        "score": 1.5011,
+        "text": "Date: Nov. 20\n\nSource: Ken Rosenthal, The Athletic\n\nBuried at the bottom of Rosenthal’s piece on what an Ohtani contract might look like — incentives, opt-outs and all sorts of stuff — is this little bit of reporting:\n\nAn agreement at the winter meetings in Nashville the first week of December would be the ideal outcome for MLB, but not necessarily for Ohtani. He perhaps will be better off waiting for the signing of Japanese righty Yoshinobu Yamamoto, who is expected to be posted for free agency as soon as Monday, triggering a 45-day window for teams to negotiate with him. Losing out on the 25-year-old Yamamoto, who could command more than $200 million, might put certain teams on tilt, improving the landscape for Ohtani.\n\nInteresting, certainly.\n\nMariners out of the Ohtani chase?\n\nDate: Nov. 17\n\nSource: Daniel Kramer, MLB.com"
+      },
+      {
+        "rank": 5,
+        "chunk_id": 7519,
+        "doc_id": 480,
+        "source": "Sporting News",
+        "published": "2023-11-27",
+        "title": "Shohei Ohtani rumors tracker: Latest news, updates on free agent's MLB future",
+        "score": 1.2988,
+        "text": "The Hot Stove dominoes have started to fall, but everyone who loves baseball — fans, players, coaches, front-office types and everyone else — is waiting for free agent Shohei Ohtani’s decision. Where will the global superstar sign his next contract?\n\nHe’s played his entire six-year MLB career with the Angels, but his teams haven’t even sniffed the postseason and Ohtani’s made his desire to win crystal clear, so he won’t be back. Will he chase every dollar possible, going solely by the highest offer? That seems unlikely, too. Remember, Ohtani wants to win.\n\nLots of teams can meet Ohtani in that middle ground, offering both lots of money — he will absolutely sign the largest contract in baseball history — and lots of chances to compete for a World Series title (or two or three). It’s a long list.\n\nMORE: Ranking 15 possible destinations for Shoehei Ohtani"
+      },
+      {
+        "rank": 6,
+        "chunk_id": 6836,
+        "doc_id": 426,
+        "source": "Sporting News",
+        "published": "2023-12-01",
+        "title": "Shohei Ohtani rumors tracker: Latest news, updates on Dodgers, Cubs & more as free agency short list emerges",
+        "score": 1.2358,
+        "text": "All eyes since the start of the offseason have been on Shohei Ohtani. And for the most part, there hasn't been much to see.\n\nThe two-way phenom is the most sought-after free agent in MLB history, with his combination of talent and marketability making him a franchise-changing player.\n\nAnd the bidding for Ohtani could be winding down soon. Multiple reports have indicated Ohtani could sign at some point during the winter meetings, which are scheduled to take place from Dec. 3 through Dec. 6.\n\nMany of the top teams are expected to be in the mix for Ohtani. The Dodgers and Cubs are among the top teams expected to be aiming to sign the two-time AL MVP, and plenty of others should continue to compete through the end to land him.\n\nHere's the latest on Ohtani's free agency pursuits.\n\nMORE: Projecting Shohei Ohtani's contract in free agency"
+      },
+      {
+        "rank": 7,
+        "chunk_id": 2151,
+        "doc_id": 120,
+        "source": "Sporting News",
+        "published": "2023-12-03",
+        "title": "MLB Winter Meetings tracker: Live updates on news, rumors, signings and trades for 2023 free agency",
+        "score": 1.2331,
+        "text": "That ask included pitchers Michael King and Drew Thorpe, who the Yankees aren't inclined to move. Stay tuned...\n\nShohei Ohtani field growing smaller\n\nDate: Friday, Dec. 1\n\nSource: Jeff Passan, ESPN\n\nIt has been expected since before he hit free agency that Ohtani would set the record for the largest fully guaranteed contract in North American sports history, with Passan reporting the deal could reach as much as $600 million.\n\nWho will hand him that contract has been much more of a mystery. Little has been leaked about the top suitors for Ohtani beyond the usual suspects. Passan reported that at least three teams initially believed to be in the running — the Mets, Rangers and Red Sox — are believed to be out now. The teams most likely to still be in the mix are the Dodgers, Cubs, Blue Jays and Angels, with the Giants' status in the race for Ohtani unknown.\n\nStar players could be traded\n\nDate: Friday, Dec. 1"
+      },
+      {
+        "rank": 8,
+        "chunk_id": 8281,
+        "doc_id": 531,
+        "source": "The New York Times",
+        "published": "2023-12-09",
+        "title": "M.L.B. Superstar Shohei Ohtani to Sign $700 Million Deal With Dodgers",
+        "score": 1.1203,
+        "text": "Ohtani has outpaced even soccer star Lionel Messi’s $674 million contract — signed in 2017 when he was with FC Barcelona.\n\nHis individual brilliance was not enough to lift the Angels into the postseason. With the Dodgers, Ohtani will now have an opportunity to add collective hardware to his trophy case. The Dodgers have won the National League West in 10 of the past 11 seasons, topped 100 victories in five of the past six full seasons and won the World Series in 2020. Ohtani has never played a postseason game in his big-league career.\n\n“My sense is that he wants to be the best ever,” said St. Louis Cardinals outfielder Lars Nootbaar, who played with Ohtani last spring in the World Baseball Classic, “but I don’t think he would ever publicly say that.”\n\nAdvertisement"
+      }
+    ],
+    "subqueries": [
+      "Sporting News Shohei Ohtani contract value",
+      "Sporting News Lourdes Gurriel Jr. contract terms"
+    ],
+    "oracle_prediction": "Yes",
+    "headline": "Right documents, wrong passages",
+    "cause": "Both required articles are in the context, but not the two sentences with the contract figures. Both are long live-update trackers that discuss many players and rumours. The question asks about contract value in general terms, and the re-ranker prefers chunks about Ohtani's free agency broadly over the passage holding the record figure (final rank 25). The $42 million sentence does not itself name Gurriel, and its chunk mentions him only briefly before moving on to an unrelated item about another player, so it matches the whole question weakly (BM25 48, dense 65, outside the 50 re-ranker candidates). Sub-queries recover the Gurriel passage (rank 2) but not the Ohtani one (rank 16)."
+  },
+  {
+    "qid": "q1572",
+    "system": "baseline",
+    "question_type": "comparison_query",
+    "question": "Does 'The New York Times' article suggest that Chelsea Football Club's expansion in the U.S. market is a strategic move under Todd Boehly's co-ownership, while 'The Guardian' and 'Sky Sports' articles focus on Chelsea Football Club's recent match outcomes and player fitness concerns, respectively, without discussing strategic market expansion?",
+    "gold_answer": "Yes",
+    "prediction": "Insufficient information",
+    "correct": 0,
+    "outcome": "retrieval_failure",
+    "failure_type": "R3_candidate_miss",
+    "n_evidence": 3,
+    "n_evidence_missing": 2,
+    "retrieval_incomplete": 1,
+    "distinct_docs_in_context": 1,
+    "max_chunks_from_one_doc": 8,
+    "evidence": [
+      {
+        "source": "The New York Times",
+        "published": "2023-11-15",
+        "title": "How U.S. Women’s Soccer Team Lured Emma Hayes Away From Chelsea",
+        "doc_id": 108,
+        "fact": "Under American Todd Boehly’s co-ownership, expanding Chelsea’s profile and reach in the U.S. would make sense, especially with USWNT internationals Catarina Macario and Mia Fishel playing their club football there — and CBS Sports holding WSL rights.",
+        "in_context": true,
+        "rank_bm25": 1,
+        "rank_dense": 3,
+        "rank_fused": 1,
+        "rank_final": 1,
+        "rank_under_subquery": 1,
+        "best_subquery": "The New York Times Chelsea Football Club U.S. market expansion Todd Boehly co-ownership strategic move"
+      },
+      {
+        "source": "The Guardian",
+        "published": "2023-10-20",
+        "title": "Pochettino looks past James mistake and stakes future on his ‘Chelsea DNA’",
+        "doc_id": 109,
+        "fact": "It was 24 September, Chelsea’s second home Premier League defeat on the spin after the one against Nottingham Forest and they were booed off again.",
+        "in_context": false,
+        "rank_bm25": 51,
+        "rank_dense": null,
+        "rank_fused": 92,
+        "rank_final": null,
+        "missing_stage": "R2b_passage_not_candidate",
+        "rank_under_subquery": 4,
+        "best_subquery": "The Guardian Chelsea Football Club recent match outcomes"
+      },
+      {
+        "source": "Sky Sports",
+        "published": "2023-10-20",
+        "title": "Arteta reveals Pochettino influence on his career | Poch: He is family",
+        "doc_id": 110,
+        "fact": "Late checks will be made on the fitness of Reece James, Axel Disasi and Nicolas Jackson, while Benoit Badiashile could return from a long-term injury.",
+        "in_context": false,
+        "rank_bm25": 27,
+        "rank_dense": null,
+        "rank_fused": 55,
+        "rank_final": null,
+        "missing_stage": "R3_candidate_miss",
+        "rank_under_subquery": 1,
+        "best_subquery": "Sky Sports Chelsea Football Club player fitness concerns"
+      }
+    ],
+    "context": [
+      {
+        "rank": 1,
+        "chunk_id": 1919,
+        "doc_id": 108,
+        "source": "The New York Times",
+        "published": "2023-11-15",
+        "title": "How U.S. Women’s Soccer Team Lured Emma Hayes Away From Chelsea",
+        "score": 2.2077,
+        "text": "The club has received several applications regarding Hayes’ replacement but has not yet started an official recruitment process. She will meet with Chelsea’s technical directors once a week to create a succession plan and will have a say in who takes the job after her.\n\nThere is the possibility of Hayes retaining a connection to the club via some sort of ambassadorial role, but it’s likely contingent upon a lack of conflict with the USWNT role and responsibilities. Under American Todd Boehly’s co-ownership, expanding Chelsea’s profile and reach in the U.S. would make sense, especially with USWNT internationals Catarina Macario and Mia Fishel playing their club football there — and CBS Sports holding WSL rights.\n\nThere is, for now, an immediate task for Hayes to focus on. Chelsea faces off against Real Madrid on Wednesday for their first match of the UWCL Champions League group stage. Her full American arrival will not come for another half a year after that."
+      },
+      {
+        "rank": 2,
+        "chunk_id": 1907,
+        "doc_id": 108,
+        "source": "The New York Times",
+        "published": "2023-11-15",
+        "title": "How U.S. Women’s Soccer Team Lured Emma Hayes Away From Chelsea",
+        "score": 1.476,
+        "text": "The main visible wrinkle in the process was Chelsea’s surprise move of announcing Hayes’ departure on Saturday, Nov. 4. With the contract not yet finalized and U.S. Soccer board approval still needed, Chelsea issued their statement at 11 a.m. ET in the U.S. in which it noted she would leave at the end of the season “to pursue a new opportunity outside of the WSL and club football.” The club feared that the news was starting to leak and wanted to share the news on its own. This began the race to confirm Hayes had been selected as the USWNT head coach.\n\nTalks between U.S. Soccer and Hayes’ representatives continued even after Chelsea’s press release. The federation’s board convened late on Saturday, Nov. 4 to approve the selection, even without the final details of the contract settled or signed."
+      },
+      {
+        "rank": 3,
+        "chunk_id": 1906,
+        "doc_id": 108,
+        "source": "The New York Times",
+        "published": "2023-11-15",
+        "title": "How U.S. Women’s Soccer Team Lured Emma Hayes Away From Chelsea",
+        "score": 1.3525,
+        "text": "However, there are ways in which the arrangement will benefit U.S. Soccer. The federation won’t owe any compensation to Chelsea, and Hayes will be fully committed to the program, with a move to Chicago in the works for next year following the completion of her time in London. Eventually, she’s expected to relocate to Atlanta thanks to U.S. Soccer’s planned combined headquarters and national training facility in Georgia. As of yet, there’s no targeted date set for the move.\n\nHayes, too, will benefit in ways other than compensation and prestige. She spoke to reporters about looking forward to spending more time with her five-year-old son, Harry. She has never been to one of his sports days, picked him up from school or taken him to an after-school club and she wants to do that.\n\nThe main visible wrinkle in the process was Chelsea’s surprise move of announcing Hayes’ departure on Saturday, Nov. 4."
+      },
+      {
+        "rank": 4,
+        "chunk_id": 1920,
+        "doc_id": 108,
+        "source": "The New York Times",
+        "published": "2023-11-15",
+        "title": "How U.S. Women’s Soccer Team Lured Emma Hayes Away From Chelsea",
+        "score": 0.5522,
+        "text": "Chelsea faces off against Real Madrid on Wednesday for their first match of the UWCL Champions League group stage. Her full American arrival will not come for another half a year after that.\n\n(Top photo: Julian Finney/Getty Images)"
+      },
+      {
+        "rank": 5,
+        "chunk_id": 1908,
+        "doc_id": 108,
+        "source": "The New York Times",
+        "published": "2023-11-15",
+        "title": "How U.S. Women’s Soccer Team Lured Emma Hayes Away From Chelsea",
+        "score": 0.5211,
+        "text": "Talks between U.S. Soccer and Hayes’ representatives continued even after Chelsea’s press release. The federation’s board convened late on Saturday, Nov. 4 to approve the selection, even without the final details of the contract settled or signed.\n\nAt the end of it all, the sides have agreed to a deal that will make Hayes the highest-paid women’s football coach in the world — though her salary is not tied to equal compensation with Berhalter. While her salary is in the same range as the USMNT head coach, it’s thought to be a reflection of the market value for Hayes. With reports that Chelsea was prepared to quadruple her salary to keep her, Hayes herself danced around the details in her first media availability with the club.\n\n“I believe in private conversations,” she said. “Of course, I’m disappointed to hear things being said in the press."
+      },
+      {
+        "rank": 6,
+        "chunk_id": 1902,
+        "doc_id": 108,
+        "source": "The New York Times",
+        "published": "2023-11-15",
+        "title": "How U.S. Women’s Soccer Team Lured Emma Hayes Away From Chelsea",
+        "score": 0.4638,
+        "text": "But the initial contact with Hayes was made a couple of months ago, early into the search, with all three top-level executives from U.S. Soccer involved in those talks. The trio also described the interview process to journalists in that September meeting – a U.S. soccer statement describes it as involving “psychometrics and abstract reasoning tests, in-depth discussions of strategy, coaching philosophy and the current player pool, as well as evaluation on the reactions to pressure, culture-building and interactions with players and staff.” USMNT coach Gregg Berhalter went through a similar process, including an abstract reasoning test, when he was re-hired by Crocker earlier in 2023.\n\nAdvertisement\n\nThe hiring process included multiple rounds of evaluation, with the list of candidates becoming smaller each time."
+      },
+      {
+        "rank": 7,
+        "chunk_id": 1899,
+        "doc_id": 108,
+        "source": "The New York Times",
+        "published": "2023-11-15",
+        "title": "How U.S. Women’s Soccer Team Lured Emma Hayes Away From Chelsea",
+        "score": 0.4094,
+        "text": "Chelsea Women had created a frenzy. On Nov. 4, the English club released a statement saying their coach Emma Hayes was leaving at the end of the season to “pursue a new opportunity outside of the Women’s Super League and club football.” Hayes had just entered her second decade in charge of the club, and few knew where she would land next.\n\nAdvertisement\n\nThat same day The Athletic, among others, reported that Hayes’ next job would be with the U.S. women’s national team, leading a four-time World Cup and Olympic gold medal-winning program into a new era. On Tuesday, U.S. Soccer made her appointment official.\n\nHayes, who previously won six WSL titles in England, will become the 10th full-time coach of the U.S., but not until her final season with Chelsea is complete next May."
+      },
+      {
+        "rank": 8,
+        "chunk_id": 1905,
+        "doc_id": 108,
+        "source": "The New York Times",
+        "published": "2023-11-15",
+        "title": "How U.S. Women’s Soccer Team Lured Emma Hayes Away From Chelsea",
+        "score": 0.2644,
+        "text": "Women's National Soccer Team (@USWNT) November 14, 2023\n\nHayes will remain exclusively with Chelsea through the end of their WSL campaign and the Champions League season. She will not work with the U.S. in international windows.\n\n“I’m here until the end,” she said in her press conference on Friday. “I haven’t died, I haven’t gone anywhere. I’m here, doing this job. My full focus and attention is on what I do for Chelsea.”\n\nAdvertisement\n\nHayes could be tied up with Chelsea as late as May 25 if the London club makes the Champions League final; notably, an international window that would theoretically be Hayes’ first in charge begins just two days later, on May 27.\n\nHowever, there are ways in which the arrangement will benefit U.S. Soccer."
+      }
+    ],
+    "subqueries": [
+      "The New York Times Chelsea Football Club U.S. market expansion Todd Boehly co-ownership strategic move",
+      "The Guardian Chelsea Football Club recent match outcomes",
+      "Sky Sports Chelsea Football Club player fitness concerns"
+    ],
+    "oracle_prediction": "Yes",
+    "headline": "First-stage miss: topic words dominate a three-article question",
+    "cause": "The Guardian and Sky Sports passages are about a match result and injury checks. The question only describes them abstractly ('match outcomes', 'player fitness concerns') and spends most of its words on Chelsea's U.S. expansion. Their passages rank 51 and 27 in BM25 and outside the dense top 100, so they never reach the 50 re-ranker candidates, while the New York Times article fills all eight slots. The embedding and the term statistics are both dominated by the first clause of the compound query. Sub-queries lift the two missed passages to ranks 4 and 1."
+  },
+  {
+    "qid": "q2278",
+    "system": "baseline",
+    "question_type": "temporal_query",
+    "question": "After TechCrunch reported on Starz laying off more than 10% of its staff on September 28, 2023, did the same news source report a larger or smaller percentage of layoffs at Synapse on October 8, 2023?",
+    "gold_answer": "Larger",
+    "prediction": "Insufficient information",
+    "correct": 0,
+    "outcome": "retrieval_failure",
+    "failure_type": "R2b_passage_not_candidate",
+    "n_evidence": 2,
+    "n_evidence_missing": 1,
+    "retrieval_incomplete": 1,
+    "distinct_docs_in_context": 1,
+    "max_chunks_from_one_doc": 8,
+    "evidence": [
+      {
+        "source": "TechCrunch",
+        "published": "2023-09-28",
+        "title": "A comprehensive list of 2023 tech layoffs",
+        "doc_id": 49,
+        "fact": "Is laying off more than 10% of its staff ahead of the company spinning out from Lionsgate, CEO Jeffrey Hirsch announced November 3.",
+        "in_context": true,
+        "rank_bm25": 5,
+        "rank_dense": 2,
+        "rank_fused": 3,
+        "rank_final": 1,
+        "rank_under_subquery": 1,
+        "best_subquery": "TechCrunch Starz laying off more than 10% of staff September 28, 2023"
+      },
+      {
+        "source": "TechCrunch",
+        "published": "2023-10-08",
+        "title": "Here’s how Rainforest, a budding Stripe rival, aims to win over software companies",
+        "doc_id": 75,
+        "fact": "In June, CEO Sankaet Pathak wrote in a blog post that the company had let go of 18% of its workforce as “the current macroeconomic conditions” had begun to impact its clients and platforms, affecting its anticipated growth.",
+        "in_context": false,
+        "rank_bm25": null,
+        "rank_dense": null,
+        "rank_fused": null,
+        "rank_final": null,
+        "missing_stage": "R2b_passage_not_candidate",
+        "rank_under_subquery": null,
+        "best_subquery": null
+      }
+    ],
+    "context": [
+      {
+        "rank": 1,
+        "chunk_id": 742,
+        "doc_id": 49,
+        "source": "TechCrunch",
+        "published": "2023-09-28",
+        "title": "A comprehensive list of 2023 tech layoffs",
+        "score": 6.8933,
+        "text": "OpenSea\n\nLaid off about 50% of its staff, the company confirmed November 3. CEO Devin Finzer posted a statement on X saying the NFT marketplace is now focused on “OpenSea 2.0.”\n\nStarz\n\nIs laying off more than 10% of its staff ahead of the company spinning out from Lionsgate, CEO Jeffrey Hirsch announced November 3. The network and streaming app will also exit Australia and the U.K.\n\nFaire\n\nLaid off about 250 people November 3 as part of restructuring. The wholesale marketplace raised a $416 million extension at a $12.6 billion valuation last year.\n\nNiu\n\nConfirmed to TechCrunch November 3 that it is issuing a round of layoffs affecting about 10% of their workforce, citing “fierce competition.”\n\n100 Thieves\n\nIs reducing its workforce by 20%, CEO John Robinson announced November 2. The esports brand is spinning out its game studio as well as its energy drink brand, Juvee.\n\nOpenSpace"
+      },
+      {
+        "rank": 2,
+        "chunk_id": 749,
+        "doc_id": 49,
+        "source": "TechCrunch",
+        "published": "2023-09-28",
+        "title": "A comprehensive list of 2023 tech layoffs",
+        "score": 5.2055,
+        "text": "Hopper\n\nIs reducing its full-time staff by 30%, amounting to 250 job cuts, the company announced October 3.\n\nChainalysis\n\nAnnounced October 2 that it is laying off around 15% of its workforce, affecting approximately 150 employees.\n\nSeptember 2023\n\nIronNet\n\nIn a regulatory filing published September 29, the cybersecurity startup has ceased all business activities as it prepares for Chapter 7 bankruptcy and has laid off its remaining staff.\n\nNaughty Dog\n\nIs reportedly cutting at least 25 contract developers, two sources familiar with the situation told Kotaku.\n\nEpic Games\n\nAnnounced on September 28 that the Fortnite maker is laying off 16% of its workforce, amounting to 870 people.\n\nTalkdesk\n\nAn impacted employee confirmed on September 27 that at least 140 people, if not more, were affected by Talkdesk’s third round of layoffs in less than 14 months.\n\nByju’s\n\nAnnounced on September 26, the company plans to cut 5,000 jobs due to restructuring efforts."
+      },
+      {
+        "rank": 3,
+        "chunk_id": 750,
+        "doc_id": 49,
+        "source": "TechCrunch",
+        "published": "2023-09-28",
+        "title": "A comprehensive list of 2023 tech layoffs",
+        "score": 4.9969,
+        "text": "Byju’s\n\nAnnounced on September 26, the company plans to cut 5,000 jobs due to restructuring efforts. The startup has eliminated more than 10,000 positions in the past two years.\n\nRoblox\n\nConfirmed to TechCrunch on September 21, Roblox let go of 30 employees in its talent acquisition organization. No other teams are impacted.\n\nDivvy Homes\n\nAnnounced on September 11 that it is laying off 94 employees.\n\nSensor Tower\n\nAnnounced on September 8 that it laid off approximately 40 people out of the 270+ at the company, including C-suite executives.\n\nRoku\n\nAnnounced September 6 that it plans to lay off approximately 10% of its workforce, representing over 300 employees.\n\nAugust 2023\n\nMalwarebytes\n\nAnnounced on August 31 that it laid off 100 employees, mainly impacting corporate employees.\n\nTwiga\n\nAnnounced on August 21 that it is laying off 283 employees, or 33% of its workforce.\n\nSecureWorks"
+      },
+      {
+        "rank": 4,
+        "chunk_id": 748,
+        "doc_id": 49,
+        "source": "TechCrunch",
+        "published": "2023-09-28",
+        "title": "A comprehensive list of 2023 tech layoffs",
+        "score": 4.9812,
+        "text": "Blue Origin\n\nLaid off 40 people October 10, including software engineers and program managers, according to The Information.\n\nStitch Fix\n\nWill lay off 558 employees after the personal styling subscription service closes a distribution center in Dallas.\n\nSynapse\n\nConfirmed October 6 that it had laid off 86 people, about 40% of the a16z-backed fintech company. Earlier in the year, Synapse laid off 18% of its employees after its growth slowed.\n\nBird\n\nIssued a new round of layoffs after acquiring Spin, according to an email interim CEO Michael Washinushi sent to the company. The layoffs came one week after the company was delisted from the New York Stock Exchange, and the exact number remains unknown.\n\nQualtrics\n\nAnnounced on October 4 that 780 roles are being eliminated and that “several hundred” roles are changing or moving locations in 2024.\n\nHopper\n\nIs reducing its full-time staff by 30%, amounting to 250 job cuts, the company announced October 3."
+      },
+      {
+        "rank": 5,
+        "chunk_id": 747,
+        "doc_id": 49,
+        "source": "TechCrunch",
+        "published": "2023-09-28",
+        "title": "A comprehensive list of 2023 tech layoffs",
+        "score": 4.8924,
+        "text": "Bandcamp\n\nEliminated 50% of its staff on October 16 after ownership changed from video game company Epic to music licensing platform Songtradr.\n\nLinkedIn\n\nConfirmed October 16 that it will cut 668 more jobs, bringing the total to nearly 1,400 this year, with the bulk of the most recent cuts impacting those with R&D roles.\n\nFlexport\n\nOn October 13 began laying off 20% of its workers, about 600 people, as it prepares for restructuring, and continues a cost-cutting campaign that began with rescinding offers and working to lease office space.\n\nQualcomm\n\nIs cutting 1,258 jobs in two of its California offices. According to a filing with the California Employment Development Department, the semiconductor company plans to make the reductions in December.\n\nBlue Origin\n\nLaid off 40 people October 10, including software engineers and program managers, according to The Information.\n\nStitch Fix\n\nWill lay off 558 employees after the personal styling subscription service closes a distribution center in Dallas.\n\nSynapse"
+      },
+      {
+        "rank": 6,
+        "chunk_id": 766,
+        "doc_id": 49,
+        "source": "TechCrunch",
+        "published": "2023-09-28",
+        "title": "A comprehensive list of 2023 tech layoffs",
+        "score": 4.6245,
+        "text": "Y Combinator\n\nAnnounced March 13 that it will impact 20% of staff, or 17 team members.\n\nSalesforce…continued\n\nSalesforce first announced that it was laying off 10% of the workforce in January, but some employees didn’t know until February. The week of March 10, more employees are just learning they have been laid off. Salesforce confirmed that these layoffs were part of the 10%.\n\nAtlassian\n\nAnnounced on March 6, Atlassian is laying off about 500 employees, or 5% of its total workforce.\n\nSiriusXM\n\nAnnounced on March 6, the company laid off 475 employees, or 8% of its total workforce.\n\nAlerzo\n\nThe Nigerian B2B e-commerce platform had a headcount of more than 2,000 before a first round of layoffs in September 2022. Alerzo has laid off 15% of its full-time workforce, the company confirmed on March 6, leaving about 800 employees at the startup.\n\nCerebral"
+      },
+      {
+        "rank": 7,
+        "chunk_id": 746,
+        "doc_id": 49,
+        "source": "TechCrunch",
+        "published": "2023-09-28",
+        "title": "A comprehensive list of 2023 tech layoffs",
+        "score": 4.5382,
+        "text": "LegalZoom\n\nPlans to lay off more than 100 workers in its sales division, the company disclosed in a Worker Adjustment and Retraining Notification Act letter.\n\nPlume\n\nLaid off more than two dozen workers, TechCrunch learned October 18, about a year after the trans healthcare startup raised a $24 million Series B.\n\nGoogle\n\nEliminated at least 40 roles in its news division, Google confirmed October 18.\n\nExpedia Group\n\nCut around 100 jobs, Skift reports, in its second round of layoffs in recent months. The cuts reportedly impacted employees across data and AI.\n\nStack Overflow\n\nLaid off 28% of its staff, more than likely impacting 100 people, the Prosus-owned company announced October 16.\n\nBandcamp\n\nEliminated 50% of its staff on October 16 after ownership changed from video game company Epic to music licensing platform Songtradr.\n\nLinkedIn"
+      },
+      {
+        "rank": 8,
+        "chunk_id": 733,
+        "doc_id": 49,
+        "source": "TechCrunch",
+        "published": "2023-09-28",
+        "title": "A comprehensive list of 2023 tech layoffs",
+        "score": 4.5032,
+        "text": "D2iQ\n\nIs shutting down its operations and selling its assets to Nutanix.\n\nAtmosphere\n\nHas reportedly eliminated a large part of its workforce. The business-focused streaming TV service raised $100 million in 2022.\n\nTidal\n\nIs laying off more than 10% of its staff, the company confirmed to TechCrunch December 7.\n\nZestMoney\n\nIs shutting down operations. The Goldman Sachs-backed “buy now, pay later” startup was once valued at $450 million.\n\nNavan\n\nIs cutting about 145 roles as the travel startup previously known as TripActions plans to become public.\n\nIncredibuild\n\nIs laying off 20% of its workforce. The software development startup previously raised $35 million in a Series B funding in 2022.\n\nBill\n\nWill cut around 15% of its workforce, the company announced December 5, and close its Sydney office to increase profitability.\n\nCourseHero\n\nAnnounced December 5 it eliminated 23 employees across engineering, operations and development.\n\nPivo"
+      }
+    ],
+    "subqueries": [
+      "TechCrunch Starz laying off more than 10% of staff September 28, 2023",
+      "TechCrunch Synapse layoffs percentage October 8, 2023"
+    ],
+    "oracle_prediction": "Insufficient information",
+    "headline": "Chunk boundary separates the entity from its fact",
+    "cause": "In the TechCrunch weekly article the sentence introducing Synapse ('Banking-as-a-service startup Synapse confirmed…', character 7492) ends the previous chunk. The chunk holding the evidence starts at character 7574 and refers only to 'The San Francisco-based company' and its CEO, so the word Synapse never appears in it. It is absent from the BM25, dense and fused lists altogether. This is a preprocessing failure (lost coreference), compounded by the long TechCrunch layoffs list taking all eight slots. The annotated evidence is also a June figure (18%) rather than the October layoff the question refers to. A probe (results/case_probes.json) supports this cause: when the oracle chunk is extended back to include the Synapse sentence, the model changes from 'Insufficient information' to the correct answer, 'Larger'."
+  },
+  {
+    "qid": "q2290",
+    "system": "baseline",
+    "question_type": "temporal_query",
+    "question": "Did Polygon recommend Nintendo Switch games after The Verge suggested a GameStop gift card as a last-minute gift option, which could be used to purchase such games?",
+    "gold_answer": "no",
+    "prediction": "Insufficient information",
+    "correct": 0,
+    "outcome": "generation_failure",
+    "failure_type": "G1_false_abstention",
+    "n_evidence": 2,
+    "n_evidence_missing": 0,
+    "retrieval_incomplete": 0,
+    "distinct_docs_in_context": 3,
+    "max_chunks_from_one_doc": 6,
+    "evidence": [
+      {
+        "source": "The Verge",
+        "published": "2023-12-24",
+        "title": "Here are over 40 last-minute gifts you can still nab before Christmas",
+        "doc_id": 291,
+        "fact": "Alternatively, you could buy a gift card to a store like GameStop (Amazon, GameStop), which is useful if you don’t know which console your giftee prefers or want to give them the option of buying accessories and games.",
+        "in_context": true,
+        "rank_bm25": 1,
+        "rank_dense": 6,
+        "rank_fused": 3,
+        "rank_final": 3,
+        "rank_under_subquery": 1,
+        "best_subquery": "The Verge GameStop gift card last-minute gift option"
+      },
+      {
+        "source": "Polygon",
+        "published": "2023-12-24",
+        "title": "6 games to play first on your new Nintendo Switch",
+        "doc_id": 292,
+        "fact": "Luckily, we’ve got six recommendations, ranging from modern Nintendo classics (that you can’t play on any non-Nintendo console) to indie games that are perfect for the Switch.",
+        "in_context": true,
+        "rank_bm25": 9,
+        "rank_dense": 25,
+        "rank_fused": 10,
+        "rank_final": 5,
+        "rank_under_subquery": 1,
+        "best_subquery": "Polygon recommended Nintendo Switch games"
+      }
+    ],
+    "context": [
+      {
+        "rank": 1,
+        "chunk_id": 4948,
+        "doc_id": 291,
+        "source": "The Verge",
+        "published": "2023-12-24",
+        "title": "Here are over 40 last-minute gifts you can still nab before Christmas",
+        "score": 2.4088,
+        "text": "grants them access to free titles and discounts every month, lets them play games online, and allows them to access cloud-based backups. PlayStation Plus memberships start at $9.99 a month, and you can subscribe directly via PlayStation or buy a three-month subscription with a PlayStation Plus gift card, which is available at Amazon, Best Buy, and Target for $30. Nintendo Switch lovers, meanwhile, might enjoy an annual subscription to Nintendo Switch Online , which starts at $19.99 a year (Amazon, Best Buy, and GameStop). The membership lets giftees play with more than 70 retro games released during the NES, SNES, and original Game Boy eras. They can also play online with friends and access cloud saves.\n\n, which starts at $19.99 a year (Amazon, Best Buy, and GameStop). The membership lets giftees play with more than 70 retro games released during the NES, SNES, and original Game Boy eras."
+      },
+      {
+        "rank": 2,
+        "chunk_id": 4949,
+        "doc_id": 291,
+        "source": "The Verge",
+        "published": "2023-12-24",
+        "title": "Here are over 40 last-minute gifts you can still nab before Christmas",
+        "score": 2.345,
+        "text": ", which starts at $19.99 a year (Amazon, Best Buy, and GameStop). The membership lets giftees play with more than 70 retro games released during the NES, SNES, and original Game Boy eras. They can also play online with friends and access cloud saves. If you’re willing to fork out extra money, you can also buy an annual Nintendo Switch Online + Expansion Pack subscription . In addition to offering all the same benefits as the Switch Online membership, it also grants access to Game Boy Advance, Sega Genesis, and Nintendo 64 games, as well as DLC content for some titles. Individual plans cost $49.99 (Amazon, Walmart), while a family plan — which allows for up to eight accounts — is currently available via gift card at Amazon and Walmart for $71.89 ($8 off).\n\n."
+      },
+      {
+        "rank": 3,
+        "chunk_id": 4950,
+        "doc_id": 291,
+        "source": "The Verge",
+        "published": "2023-12-24",
+        "title": "Here are over 40 last-minute gifts you can still nab before Christmas",
+        "score": 1.4946,
+        "text": "Individual plans cost $49.99 (Amazon, Walmart), while a family plan — which allows for up to eight accounts — is currently available via gift card at Amazon and Walmart for $71.89 ($8 off).\n\n. In addition to offering all the same benefits as the Switch Online membership, it also grants access to Game Boy Advance, Sega Genesis, and Nintendo 64 games, as well as DLC content for some titles. Individual plans cost $49.99 (Amazon, Walmart), while a family plan — which allows for up to eight accounts — is currently available via gift card at Amazon and Walmart for $71.89 ($8 off). Alternatively, you could buy a gift card to a store like GameStop (Amazon, GameStop), which is useful if you don’t know which console your giftee prefers or want to give them the option of buying accessories and games.\n\nGifts for the adventurers and globe-trotters"
+      },
+      {
+        "rank": 4,
+        "chunk_id": 4947,
+        "doc_id": 291,
+        "source": "The Verge",
+        "published": "2023-12-24",
+        "title": "Here are over 40 last-minute gifts you can still nab before Christmas",
+        "score": -0.3535,
+        "text": "Not only will these memberships grant him access to free digital titles but they also come with perks such as online multiplayer and cloud-based saves, among other incentives.\n\nIf your giftee is a PlayStation 4 or PlayStation 5 owner, a membership to PlayStation Plus grants them access to free titles and discounts every month, lets them play games online, and allows them to access cloud-based backups. PlayStation Plus memberships start at $9.99 a month, and you can subscribe directly via PlayStation or buy a three-month subscription with a PlayStation Plus gift card, which is available at Amazon, Best Buy, and Target for $30.\n\ngrants them access to free titles and discounts every month, lets them play games online, and allows them to access cloud-based backups."
+      },
+      {
+        "rank": 5,
+        "chunk_id": 4976,
+        "doc_id": 292,
+        "source": "Polygon",
+        "published": "2023-12-24",
+        "title": "6 games to play first on your new Nintendo Switch",
+        "score": -0.6885,
+        "text": "The hardest part is where to even start, in terms of sorting through your options. Luckily, we’ve got six recommendations, ranging from modern Nintendo classics (that you can’t play on any non-Nintendo console) to indie games that are perfect for the Switch.\n\nIt was really and truly difficult to narrow it down to just six — there’s so much great stuff out there! — so if you’re looking for more recommendations, definitely check out the 22 best Nintendo Switch games, 36 best couch co-op games for Nintendo Switch, and the best Nintendo Switch games for grown-ups.\n\nThe best classic Nintendo Switch games to play first\n\nNintendo is home to some of the most iconic gaming franchises, and a great place to start for any first time Switch owner is with these modern-day Zelda, Mario, and Animal Crossing games."
+      },
+      {
+        "rank": 6,
+        "chunk_id": 6819,
+        "doc_id": 424,
+        "source": "The Verge",
+        "published": "2023-12-18",
+        "title": "The Verge’s 2023 holiday gift guide for kids",
+        "score": -0.7053,
+        "text": "Samba de Amigo: Party Central (Nintendo Switch) Samba de Amigo: Party Central may not have maracas controllers like the original Dreamcast games, but on the flip side, all you need to get shaking are your Joy-Con controllers. The music rhythm game is loaded with modern pop songs from the likes of Ariana Grande and Charli XCX — not to mention classics like Ricky Martin’s “The Cup of Life” — and there are even Sonic the Hedgehog cameos to marvel at.\n\nPrice: $14.99+ Amazon Best Buy GameStop\n\nApple iPad (2021) The ninth-gen iPad isn’t just the final holdout in Apple’s tablet lineup to have a 3.5mm headphone jack; it’s also a great device despite its age."
+      },
+      {
+        "rank": 7,
+        "chunk_id": 4946,
+        "doc_id": 291,
+        "source": "The Verge",
+        "published": "2023-12-24",
+        "title": "Here are over 40 last-minute gifts you can still nab before Christmas",
+        "score": -1.0609,
+        "text": "Below are some of the most popular, as well as a few catered toward anime diehards, horror lovers, and those looking for something more niche.\n\nThe Disney Bundle (monthly subscription, with ads) $ 15 The Disney Bundle caters to all kinds of passions as it grants ad-supported access to Disney Plus, Hulu, and ESPN Plus for $14.99 a month. That way, sports fans can watch all the latest games, while the rest of the family streams Percy Jackson and the Olympians, Ahsoka, and The Bear. $15 at Disney\n\nGifts for the gamers\n\nIf you’re not sure which type of games your giftee prefers, you can gift them an Xbox, PlayStation, or Nintendo subscription. Not only will these memberships grant him access to free digital titles but they also come with perks such as online multiplayer and cloud-based saves, among other incentives."
+      },
+      {
+        "rank": 8,
+        "chunk_id": 4974,
+        "doc_id": 291,
+        "source": "The Verge",
+        "published": "2023-12-24",
+        "title": "Here are over 40 last-minute gifts you can still nab before Christmas",
+        "score": -1.5305,
+        "text": "Members also get to connect with other crafters in the Craftsy community and attend live events.\n\nGift cards for pretty much anyone\n\nSometimes the best gift card is one that’ll give your giftee a ton of options, especially if you’re having a hard time figuring out what they want. Gift cards from major retailers like Amazon, Best Buy, Walmart, and Target are perfect in these situations, namely because they’ll let your giftee choose whatever they like from a wide range of departments."
+      }
+    ],
+    "subqueries": [
+      "Polygon recommended Nintendo Switch games",
+      "The Verge GameStop gift card last-minute gift option"
+    ],
+    "oracle_prediction": "Insufficient information",
+    "headline": "Same-day ordering: time dropped in preprocessing, and refusal persists without that",
+    "cause": "Both evidence passages are retrieved, so this is a generation-stage failure. The question asks whether Polygon recommended games after The Verge's gift-card suggestion. Both articles are dated 24 December 2023; Polygon was published at 15:00 UTC and The Verge at 19:15 UTC, which explains the ground truth 'no'. The chunk header keeps only the date, so the order cannot be determined from the context: a real preprocessing defect. A probe (results/case_probes.json) shows it is not the whole explanation: with full timestamps restored in the oracle passages the model still answers 'Insufficient information'. The model therefore also fails to carry out the timestamp comparison under the current prompt, or reads the loosely worded 'after' differently."
+  },
+  {
+    "qid": "q0871",
+    "system": "baseline",
+    "question_type": "temporal_query",
+    "question": "Has the redemption option for cash back rewards as statement credits for cardholders changed between the 'American Express Cash Magnet® card' as reported by Fortune before November 3, 2023, or the 'Fifth Third 1.67% Card' as reported by the same news source?",
+    "gold_answer": "no",
+    "prediction": "Insufficient information",
+    "correct": 0,
+    "outcome": "generation_failure",
+    "failure_type": "G1_false_abstention",
+    "n_evidence": 2,
+    "n_evidence_missing": 0,
+    "retrieval_incomplete": 0,
+    "distinct_docs_in_context": 2,
+    "max_chunks_from_one_doc": 7,
+    "evidence": [
+      {
+        "source": "Fortune",
+        "published": "2023-11-13",
+        "title": "Fifth Third 1.67% Cash/Back Card: One of the simplest cash back credit cards with an above-average return",
+        "doc_id": 470,
+        "fact": "When you earn points with the Fifth Third 1.67% Card, you can use them toward a statement credit on your card to offset your balance.",
+        "in_context": true,
+        "rank_bm25": 6,
+        "rank_dense": 5,
+        "rank_fused": 5,
+        "rank_final": 8,
+        "rank_under_subquery": 2,
+        "best_subquery": "Fortune Fifth Third 1.67% Card cash back rewards statement credits redemption option"
+      },
+      {
+        "source": "Fortune",
+        "published": "2023-11-03",
+        "title": "American Express Cash Magnet® Card review: a simple, no-nonsense cash back card",
+        "doc_id": 471,
+        "fact": "If you have the American Express Cash Magnet® card, you can redeem your cash back rewards for statement credits to your account.",
+        "in_context": true,
+        "rank_bm25": 1,
+        "rank_dense": 2,
+        "rank_fused": 1,
+        "rank_final": 1,
+        "rank_under_subquery": 1,
+        "best_subquery": "Fortune American Express Cash Magnet card cash back rewards statement credits redemption option before November 3, 2023"
+      }
+    ],
+    "context": [
+      {
+        "rank": 1,
+        "chunk_id": 7429,
+        "doc_id": 471,
+        "source": "Fortune",
+        "published": "2023-11-03",
+        "title": "American Express Cash Magnet® Card review: a simple, no-nonsense cash back card",
+        "score": 5.1586,
+        "text": "How to redeem American Express Cash Magnet® Card cash back rewards\n\nIf you have the American Express Cash Magnet® card, you can redeem your cash back rewards for statement credits to your account.\n\nThere is no minimum required to redeem rewards. Rewards will be in the form of a statement credit of $1 for every reward dollar you redeem. For example, if you have 50.50 reward dollars, you can redeem those rewards for a $50.50 statement credit.\n\nStatement credits will be applied to your account within three days, but statement credits cannot be used toward the minimum amount due. Unless the statement credit reduces your balance to $0, you’re still required to make the minimum payment.\n\nAdditional benefits\n\nCompared to the benefits of other credit cards, the American Express Cash Magnet® Card is more limited. However, it does offer the following perks:"
+      },
+      {
+        "rank": 2,
+        "chunk_id": 7427,
+        "doc_id": 471,
+        "source": "Fortune",
+        "published": "2023-11-03",
+        "title": "American Express Cash Magnet® Card review: a simple, no-nonsense cash back card",
+        "score": 4.4093,
+        "text": "One important thing to note: American Express doesn’t allow cardholders to earn rewards during a billing period if the cardmember hasn’t paid the minimum payment due by the due date.\n\nDoes American Express Cash Magnet® Card offer a new customer bonus?\n\nIf you are a new customer, you can qualify for a $200 statement credit if you spend $2,000 in the first 6 months of card ownership. Once you’ve reached the spending threshold, American Express will credit the $200 to your account as a statement credit. However, it can take eight to 12 weeks after reaching the spending requirement to receive the credit.\n\nThe bonus on the American Express Cash Magnet® card is relatively low—it’s possible to find cards without annual fees that offer higher bonus amounts—but the bonus offer gives customers more time to reach the spending threshold."
+      },
+      {
+        "rank": 3,
+        "chunk_id": 7428,
+        "doc_id": 471,
+        "source": "Fortune",
+        "published": "2023-11-03",
+        "title": "American Express Cash Magnet® Card review: a simple, no-nonsense cash back card",
+        "score": 3.3893,
+        "text": "The bonus on the American Express Cash Magnet® card is relatively low—it’s possible to find cards without annual fees that offer higher bonus amounts—but the bonus offer gives customers more time to reach the spending threshold.\n\nMany cards require cardmembers to reach the spending threshold within three months, so unless you spend a significant amount of money each month with your card, you’re unlikely to reach the spending requirement.\n\nWith the American Express Cash Magnet® card, you have six months to reach the spending threshold. Even if you only use the card for routine expenses, such as utility bills, streaming services, gas for your car or groceries, you could likely reach the spending requirement within six months and earn the $200 cash back bonus.\n\nHow to redeem American Express Cash Magnet® Card cash back rewards\n\nIf you have the American Express Cash Magnet® card, you can redeem your cash back rewards for statement credits to your account.\n\nThere is no minimum required to redeem rewards."
+      },
+      {
+        "rank": 4,
+        "chunk_id": 7423,
+        "doc_id": 471,
+        "source": "Fortune",
+        "published": "2023-11-03",
+        "title": "American Express Cash Magnet® Card review: a simple, no-nonsense cash back card",
+        "score": 3.3452,
+        "text": "Why we like this card: It offers a flat cash back rate on all purchases, so you don’t have to worry about the hassle of keeping track of and activating bonus spending categories. So this card is ideal for those looking for a basic rewards card without annual fees.\n\nPros No annual fee\n\nFlat cash back rate\n\nAttainable new-cardmember bonus Cons Charges foreign transaction fees\n\nLimited redemption options\n\nFew card benefits\n\nAmerican Express Cash Magnet® Card: Overview\n\nIntro APR: 0% for the first 15 months from the date of account opening. After that, your APR will be 19.24%–29.99% variable\n\nAPR\n\nPurchase: 19.24%–29.99% variable\n\n19.24%–29.99% variable Balance transfer: 0%, APR for the first 15 months from the date of account opening on balance transfers requested within 60 days of account opening."
+      },
+      {
+        "rank": 5,
+        "chunk_id": 7426,
+        "doc_id": 471,
+        "source": "Fortune",
+        "published": "2023-11-03",
+        "title": "American Express Cash Magnet® Card review: a simple, no-nonsense cash back card",
+        "score": 2.2679,
+        "text": "Plus, it offers new cardmembers 15 months at 0% APR on purchases and balance transfers completed within the first 60 days of opening an account, giving you more than a year to make payments without interest.\n\nHowever, the card isn’t particularly useful if you travel often. It charges foreign transaction fees, and it lacks the travel benefits that other cards offer.\n\nAmerican Express Cash Magnet® Card: Rewards\n\nUsing the Cash Magnet Card to earn rewards is simple: you’ll earn an unlimited 1.5% cash back on every purchase you make. The only transactions you won’t earn rewards on are the following:\n\nBalance transfers\n\nCash advances\n\nPurchases of traveler’s checks\n\nPurchases of prepaid cards or reloading card balances\n\nPerson-to-person transfers, such as Venmo transactions\n\nOne important thing to note: American Express doesn’t allow cardholders to earn rewards during a billing period if the cardmember hasn’t paid the minimum payment due by the due date."
+      },
+      {
+        "rank": 6,
+        "chunk_id": 7425,
+        "doc_id": 471,
+        "source": "Fortune",
+        "published": "2023-11-03",
+        "title": "American Express Cash Magnet® Card review: a simple, no-nonsense cash back card",
+        "score": 2.25,
+        "text": "29.99% Penalty: 29.99% variable, this APR may be applied to new transactions on your account if you make one or more late payments; or your payment is returned by your bank\n\nAnnual fee: $0\n\nForeign transaction fee: 2.7% of each transaction after conversion to US dollars\n\nLate payment fee: up to $40\n\nReturned payment fee: up to $40\n\nWhether you’re looking for a basic rewards credit card or want to take advantage of a low APR for a major purchase or balance transfer, the American Express Cash Magnet® Card could be a worthwhile option for you. With a $0 annual fee, it offers a flat cash back rate on all purchases, and there’s no limit on how much you can earn in rewards.\n\nPlus, it offers new cardmembers 15 months at 0% APR on purchases and balance transfers completed within the first 60 days of opening an account, giving you more than a year to make payments without interest."
+      },
+      {
+        "rank": 7,
+        "chunk_id": 7433,
+        "doc_id": 471,
+        "source": "Fortune",
+        "published": "2023-11-03",
+        "title": "American Express Cash Magnet® Card review: a simple, no-nonsense cash back card",
+        "score": 2.1927,
+        "text": "With no annual fee and 1.5% cash back on every purchase, it’s a no-frills, no-hassle addition to your wallet.\n\nBut if you love to travel, you’ll likely need another credit card. Other options offer more comprehensive travel benefits, such as reimbursing you for TSA PreCheck fees or travel interruption/cancellation insurance, and you can find other cards that don’t charge foreign transaction fees.\n\nCredit cards similar to American Express Cash Magnet® Card\n\nIf the American Express Cash Magnet® Card isn’t the best choice for you, consider these alternatives:\n\nAmex Blue Cash Everyday vs. ​​American Express Cash Magnet® Card\n\nThe Blue Cash Everyday® Card from American Express is similar to the American Express Cash Magnet® Card in its fees and APR offers, but it has a different rewards structure. With this card, you’ll earn:\n\n3% cash back on up to $6,000 spent on groceries per year"
+      },
+      {
+        "rank": 8,
+        "chunk_id": 7414,
+        "doc_id": 470,
+        "source": "Fortune",
+        "published": "2023-11-13",
+        "title": "Fifth Third 1.67% Cash/Back Card: One of the simplest cash back credit cards with an above-average return",
+        "score": 1.6844,
+        "text": "How to redeem Fifth Third 1.67% Cash/Back Card rewards\n\nWhen it comes to using your rewards, the Fifth Third 1.67% Card doesn’t have many tricks up its sleeve.\n\nStatement credit\n\nWhen you earn points with the Fifth Third 1.67% Card, you can use them toward a statement credit on your card to offset your balance. You can do this immediately after the rewards are posted to your account.\n\nMany cash back credit cards require you to earn a specific amount before you’re eligible to redeem them ($25 is a common threshold). This card does not.\n\nDirect deposit\n\nAlternatively, you can request a direct deposit into your Fifth Third checking or savings account if you don’t currently have a balance on your credit card, or if you’d like to use your funds in some way other than lowering your credit card debt.\n\nAutomatic redemptions"
+      }
+    ],
+    "subqueries": [
+      "Fortune American Express Cash Magnet card cash back rewards statement credits redemption option before November 3, 2023",
+      "Fortune Fifth Third 1.67% Card cash back rewards statement credits redemption option"
+    ],
+    "oracle_prediction": "Insufficient information",
+    "headline": "False abstention despite complete evidence",
+    "cause": "Both redemption sentences are in the context (final ranks 1 and 8): both cards allow statement credits, so nothing 'changed'. The question is badly formed ('changed between the Amex card … or the Fifth Third card') and asks for a comparison that no excerpt states explicitly. The model refuses instead of comparing the two statements; the instruction to reply 'Insufficient information' when in doubt may contribute (not tested). The oracle diagnostic reproduces the refusal, which rules out distracting context as the cause."
+  },
+  {
+    "qid": "q1102",
+    "system": "baseline",
+    "question_type": "temporal_query",
+    "question": "After Sporting News reported on NBA MVP odds with Jokic and Giannis as early favorites on October 4, 2023, did the approach of sportsbooks, as mentioned in a later article from Sporting News on November 1, 2023, regarding the use of new data and analytics by oddsmakers to set betting lines, remain consistent or change?",
+    "gold_answer": "Consistent",
+    "prediction": "Insufficient information",
+    "correct": 0,
+    "outcome": "retrieval_failure",
+    "failure_type": "R2b_passage_not_candidate",
+    "n_evidence": 2,
+    "n_evidence_missing": 1,
+    "retrieval_incomplete": 1,
+    "distinct_docs_in_context": 1,
+    "max_chunks_from_one_doc": 8,
+    "evidence": [
+      {
+        "source": "Sporting News",
+        "published": "2023-11-01",
+        "title": "Totals Betting - What is an Over/Under Bet?",
+        "doc_id": 554,
+        "fact": "When you see a total, such as 210.5 in a basketball game, it represents the combined score anticipated from both teams.",
+        "in_context": false,
+        "rank_bm25": null,
+        "rank_dense": null,
+        "rank_fused": null,
+        "rank_final": null,
+        "missing_stage": "R2b_passage_not_candidate",
+        "rank_under_subquery": null,
+        "best_subquery": null
+      },
+      {
+        "source": "Sporting News",
+        "published": "2023-10-04",
+        "title": "NBA MVP Odds 2024 Season - Jokic and Giannis early favorites",
+        "doc_id": 589,
+        "fact": "That’s because the oddsmakers are gathering information and applying new data and analytics to their lines to make them as accurate as possible.",
+        "in_context": true,
+        "rank_bm25": 1,
+        "rank_dense": 3,
+        "rank_fused": 1,
+        "rank_final": 1,
+        "rank_under_subquery": 9,
+        "best_subquery": "Sporting News October 4, 2023 NBA MVP odds Jokic Giannis early favorites"
+      }
+    ],
+    "context": [
+      {
+        "rank": 1,
+        "chunk_id": 9222,
+        "doc_id": 589,
+        "source": "Sporting News",
+        "published": "2023-10-04",
+        "title": "NBA MVP Odds 2024 Season - Jokic and Giannis early favorites",
+        "score": 5.8239,
+        "text": "That’s because the oddsmakers are gathering information and applying new data and analytics to their lines to make them as accurate as possible.\n\nYou must decide which approach works best for your betting strategy as a bettor. Do you want to wager when the lines are released with little information at your disposal but the best potential return on your bet, or do you want to wait until you have more solid information to craft your MVP speculation?\n\nWho decides the NBA MVP winner?\n\nThe NBA MVP is selected annually by a panel of sportswriters and broadcasters who vote for the players they believe are the best in the league.\n\nThis format, which started in 1980, sees each member of the panel vote for their top three players. Every first-place vote is worth five points, every second-place is worth three, and third-place is worth a single point.\n\nOne player rarely receives all of the first-place votes."
+      },
+      {
+        "rank": 2,
+        "chunk_id": 9211,
+        "doc_id": 589,
+        "source": "Sporting News",
+        "published": "2023-10-04",
+        "title": "NBA MVP Odds 2024 Season - Jokic and Giannis early favorites",
+        "score": 5.8024,
+        "text": "Trying to predict the next NBA MVP is a popular betting option at the best sports betting sites.\n\nBecause the award has no set criteria for selection, it can be notoriously difficult to predict which player will walk away with the MVP trophy at the end of the season.\n\nBelow, see the current NBA MVP odds posted at top online sportsbooks.\n\nLatest NBA MVP odds\n\nCheck up-to-date odds for the NBA Most Valuable Player Award below. Click any odds to go to the corresponding sportsbook, open an account and claim your new-bettor bonus.\n\nWho are the NBA MVP odds favorites?\n\nNikola Jokic: Falling short of a third consecutive MVP last season, Jokic steered Denver to its first NBA championship through an impressive playoff showing. During the summer, he emerged as a favored MVP candidate. As the Nuggets maintain their key lineup for another championship bid, Jokic consistently demonstrates his game prowess."
+      },
+      {
+        "rank": 3,
+        "chunk_id": 9212,
+        "doc_id": 589,
+        "source": "Sporting News",
+        "published": "2023-10-04",
+        "title": "NBA MVP Odds 2024 Season - Jokic and Giannis early favorites",
+        "score": 5.7953,
+        "text": "During the summer, he emerged as a favored MVP candidate. As the Nuggets maintain their key lineup for another championship bid, Jokic consistently demonstrates his game prowess.\n\nLuka Doncic: Doncic, among the preseason favorites for the past three years, has seen his prospects decline due to the Mavericks' limited support in Dallas, as underscored by their recent playoff absence. Although no one doubts Doncic's skills, questions about the Mavericks' contention capabilities persist.\n\nGiannis Antetokounmpo: Last season, Milwaukee's surprising first-round departure against the Heat was notably influenced by Antetokounmpo's absence for much of the series. The two-time MVP, arguably the league's premier two-way player, is poised to rebound next season. At 28, in his prime, his resolve is stronger than ever following the Bucks' premature playoff exit."
+      },
+      {
+        "rank": 4,
+        "chunk_id": 9213,
+        "doc_id": 589,
+        "source": "Sporting News",
+        "published": "2023-10-04",
+        "title": "NBA MVP Odds 2024 Season - Jokic and Giannis early favorites",
+        "score": 5.636,
+        "text": "The two-time MVP, arguably the league's premier two-way player, is poised to rebound next season. At 28, in his prime, his resolve is stronger than ever following the Bucks' premature playoff exit.\n\nJoel Embiid: Reigning MVP Embiid remains a prominent figure among top contenders. Despite the Sixers' playoff setbacks, he dominated the regular season, leading in scoring and showcasing superior rim defense. If he remains injury-free, Embiid is poised to vie for his MVP status again, hopefully with a strengthened supporting cast.\n\nHow to bet on the NBA MVP\n\nBetting on the NBA MVP has never been easier, thanks to the number of NBA betting sites and apps now available. Signing up for an account takes only a few minutes and is easy.\n\nHere are the steps:\n\nChoose your sportsbook: Not all sportsbooks are created equal. Some are easier to use than others, and some offer more incentives."
+      },
+      {
+        "rank": 5,
+        "chunk_id": 9218,
+        "doc_id": 589,
+        "source": "Sporting News",
+        "published": "2023-10-04",
+        "title": "NBA MVP Odds 2024 Season - Jokic and Giannis early favorites",
+        "score": 5.5274,
+        "text": "From there, click on the bet you want to make to add it to your bet slip, adjust how much you’re wagering, and finalize your bet.\n\nBest sportsbooks for NBA MVP odds\n\nHere are four of our favorite sportsbooks for placing MVP futures bets:\n\nDraftKings Sportsbook: The DraftKings app is one of the most prominent in the US. It offers bets for just about any market, including the NBA MVP award, and is known for its ease of use. Some of the DraftKings app’s top features include live betting options and a diverse prop betting selection.\n\nThe DraftKings app is one of the most prominent in the US. It offers bets for just about any market, including the NBA MVP award, and is known for its ease of use. Some of the DraftKings app’s top features include live betting options and a diverse prop betting selection."
+      },
+      {
+        "rank": 6,
+        "chunk_id": 9219,
+        "doc_id": 589,
+        "source": "Sporting News",
+        "published": "2023-10-04",
+        "title": "NBA MVP Odds 2024 Season - Jokic and Giannis early favorites",
+        "score": 5.3636,
+        "text": "It offers bets for just about any market, including the NBA MVP award, and is known for its ease of use. Some of the DraftKings app’s top features include live betting options and a diverse prop betting selection. FanDuel Sportsbook: Touted as one of the industry's most user-friendly and best sports betting apps, FanDuel has built a massive following. Beyond a packed futures menu that includes NBA MVP, FanDuel has a noteworthy selection of player props and a same-game parlay feature.\n\nTouted as one of the industry's most user-friendly and best sports betting apps, FanDuel has built a massive following. Beyond a packed futures menu that includes NBA MVP, FanDuel has a noteworthy selection of player props and a same-game parlay feature. BetMGM Sportsbook: While the BetMGM app may take a little getting used to, the sheer number of betting opportunities is fantastic."
+      },
+      {
+        "rank": 7,
+        "chunk_id": 9225,
+        "doc_id": 589,
+        "source": "Sporting News",
+        "published": "2023-10-04",
+        "title": "NBA MVP Odds 2024 Season - Jokic and Giannis early favorites",
+        "score": 5.3399,
+        "text": "The NBA MVP is far from the only NBA futures bet you can make. Here are some other popular NBA futures odds.\n\nThe NBA is the second-most popular sport in the US for betting, behind only the NFL. In turn, the bet types run deep.\n\nIn addition to pregame NBA betting lines such as moneylines, point spreads, and totals, you can bet on NBA player and team props, parlays, teasers, and more with legal and regulated online sportsbooks.\n\nNBA FAQ\n\nWhich player has the most MVP awards?\n\nKareem Abdul-Jabbar has the most-ever NBA MVP awards with six. He won three with the Milwaukee Bucks and three with the Los Angeles Lakers. Behind him, with five each, are Bill Russell (Boston Celtics) and Michael Jordan (Chicago Bulls).\n\nWhat is an NBA futures bet?\n\nFutures bets in any sport are wagers on an event usually weeks or months away."
+      },
+      {
+        "rank": 8,
+        "chunk_id": 9221,
+        "doc_id": 589,
+        "source": "Sporting News",
+        "published": "2023-10-04",
+        "title": "NBA MVP Odds 2024 Season - Jokic and Giannis early favorites",
+        "score": 5.2597,
+        "text": "Caesars also provides NBA betting promos and more sports betting bonuses & promotions for existing customers.\n\nWhen should you bet on NBA MVP futures?\n\nYou can bet on the regular-season NBA MVP award well before the season starts. But when is the best time? That comes down to your tolerance for risk versus reward.\n\nThe odds are so favorable when the lines for NBA Most Valuable Player are first released because the oddsmakers, like you, have very little information to work with.\n\nThey are basing their odds on past performance and expected future accomplishments, as well as the quality of the team around the top candidates for the award. Thus, the odds are quite favorable.\n\nWhile waiting for more information, such as a player’s performance during the regular season, the lines shift and become less favorable. That’s because the oddsmakers are gathering information and applying new data and analytics to their lines to make them as accurate as possible."
+      }
+    ],
+    "subqueries": [
+      "Sporting News October 4, 2023 NBA MVP odds Jokic Giannis early favorites",
+      "Sporting News November 1, 2023 sportsbooks new data analytics oddsmakers betting lines"
+    ],
+    "oracle_prediction": "Insufficient information",
+    "headline": "Annotated evidence does not match the question",
+    "cause": "The second annotated sentence ('When you see a total, such as 210.5 in a basketball game…') explains how to read an over/under bet. It says nothing about oddsmakers using new data and analytics, which is what the question attributes to the 1 November article. No query-based retriever can be expected to rank it: it is absent from all first-stage lists. The model also abstains with the oracle passages. This is a dataset annotation problem and bounds the achievable completeness."
+  }
+]

@@ -1,0 +1,61 @@
+{
+  "frozen_at_utc": "2026-11-26T18:10:14+00:00",
+  "note": "Written before any Evaluation-set run. The improved variant and all settings were chosen on the Dev set only.",
+  "selected_variant": {
+    "name": "decompose",
+    "source_filter": false,
+    "doc_cap": null,
+    "rerank": true
+  },
+  "selection_rule": "highest Dev Completeness@8, then Recall@8, then the simpler variant",
+  "config": {
+    "seed": 42,
+    "eval_per_type": 60,
+    "dev_per_type": 20,
+    "near_duplicate_jaccard": 0.6,
+    "chunk_tokens": 200,
+    "chunk_overlap_tokens": 50,
+    "embed_model": "models/bge-small-en-v1.5",
+    "rerank_model": "models/ms-marco-MiniLM-L6-v2",
+    "llm_model": "deepseek-flash",
+    "llm_base_url": "https://api.deepseek.com",
+    "llm_workers": 8,
+    "llm_max_new_calls": 600,
+    "price_input_miss": 0.15,
+    "price_input_hit": 0.003,
+    "price_output": 0.6,
+    "embed_query_prefix": "Represent this sentence for searching relevant passages: ",
+    "bm25_top_n": 100,
+    "dense_top_n": 100,
+    "rrf_k": 60,
+    "rerank_candidates": 50,
+    "context_k": 8,
+    "report_ks": [
+      2,
+      4,
+      6,
+      8,
+      10
+    ],
+    "decompose_max_tokens": 160,
+    "max_new_tokens": 32,
+    "evidence_coverage_threshold": 0.5,
+    "bootstrap_samples": 10000
+  },
+  "decomposition_prompt": "The question below combines facts from two to four different news articles. Write one search query for each article or claim it refers to.\n\nRules:\n- One query per line, at most 4 lines, no numbering and no other text.\n- Each query must stand on its own: keep that claim's news source name, date, people, organisations and topic.\n- Do not answer the question and do not add facts that are not in it.\n\nQuestion: Did The Daily Ledger report rising sales at Acme Robotics before Harbor Times reported on March 3, 2022 that Acme Robotics was closing a factory?\nQueries:\nThe Daily Ledger Acme Robotics rising sales\nHarbor Times March 3, 2022 Acme Robotics closing a factory\n\nQuestion: Who is the executive, profiled by Circuit Weekly for founding a drone start-up and reported by Harbor Times to have resigned from a university board?\nQueries:\nCircuit Weekly executive who founded a drone start-up\nHarbor Times executive resigns from university board\n\nQuestion: {question}\nQueries:",
+  "source_sha256": {
+    "src/mhrag/__init__.py": "6c04b5fe1039152c17824907b80f070eae10857677ca96f9d73ae7a6b69ba8d5",
+    "src/mhrag/chunking.py": "5324bca1c92a71ae2810653ebde304f4e6f073663ab40aa61529f71f8a5e5aa1",
+    "src/mhrag/config.py": "7ce62b6e5d6d5ee8e92e577d2196c924b9653ba01f6022977004dfcbdba6ce16",
+    "src/mhrag/data.py": "79871e87eb22c6b339772e0d3ae11fbeb7f757b9ce13665829c22161c601eece",
+    "src/mhrag/evaluate.py": "ad870959c864ca7ff397d3bca61bdc6149abfd61d3eacc240a8169180132a809",
+    "src/mhrag/failures.py": "618448b2802cb536771d61795245dc11601278f193a420d21b875b70728e0411",
+    "src/mhrag/generation.py": "95af99a8f9bb343b1dae3c4732bbe644bc732a9acfbdf97f859b5b6747551dae",
+    "src/mhrag/improved.py": "588b97ca3f638c75d2017d42b03a74c2a0f5c5931f1c40a26bd0f982ab7650b4",
+    "src/mhrag/io.py": "f59c462ae70c15cc44db931223a27a9699c75263605c9da20cdd563e3a5238ec",
+    "src/mhrag/metrics.py": "d6c435207fc541be0638413a9d95ff80d5ec81ba12a69f74aa991825c14ba0af",
+    "src/mhrag/pipeline.py": "09fa2d94450d7412134545b513b8cefc9f52aec4cc06095221ece62d5287d6e5",
+    "src/mhrag/retrieval.py": "c646e6fcba50af3b401bfbced36eb5f7c69dfebf7171cb607e86597805d0863f",
+    "src/mhrag/systems.py": "e84d5023f3748f8e0f0f44164657667d74899bf06b80ba9896d2f2900ba9ccd2"
+  }
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "qid": "q2290",
+    "change": "chunk headers show the full publication time",
+    "gold_answer": "no",
+    "contexts_differ": true,
+    "answer_with_original_passages": "Insufficient information",
+    "answer_after_change": "Insufficient information",
+    "correct_after_change": false
+  },
+  {
+    "qid": "q2278",
+    "change": "the text naming Synapse is restored in front of the evidence chunk",
+    "gold_answer": "Larger",
+    "contexts_differ": true,
+    "answer_with_original_passages": "Insufficient information",
+    "answer_after_change": "Larger",
+    "correct_after_change": true
+  }
+]

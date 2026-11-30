@@ -1,0 +1,1830 @@
+{
+  "config": {
+    "seed": 42,
+    "eval_per_type": 60,
+    "dev_per_type": 20,
+    "near_duplicate_jaccard": 0.6,
+    "chunk_tokens": 200,
+    "chunk_overlap_tokens": 50,
+    "embed_model": "models/bge-small-en-v1.5",
+    "rerank_model": "models/ms-marco-MiniLM-L6-v2",
+    "llm_model": "deepseek-flash",
+    "llm_base_url": "https://api.deepseek.com",
+    "llm_workers": 8,
+    "llm_max_new_calls": 600,
+    "price_input_miss": 0.15,
+    "price_input_hit": 0.003,
+    "price_output": 0.6,
+    "embed_query_prefix": "Represent this sentence for searching relevant passages: ",
+    "bm25_top_n": 100,
+    "dense_top_n": 100,
+    "rrf_k": 60,
+    "rerank_candidates": 50,
+    "context_k": 8,
+    "report_ks": [
+      2,
+      4,
+      6,
+      8,
+      10
+    ],
+    "decompose_max_tokens": 160,
+    "max_new_tokens": 32,
+    "evidence_coverage_threshold": 0.5,
+    "bootstrap_samples": 10000
+  },
+  "metrics": [
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "answerable",
+      "metric": "recall@2",
+      "value": 0.3389,
+      "n": 60
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "answerable",
+      "metric": "complete@2",
+      "value": 0.0167,
+      "n": 60
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "answerable",
+      "metric": "recall_strict@2",
+      "value": 0.3389,
+      "n": 60
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "answerable",
+      "metric": "complete_strict@2",
+      "value": 0.0167,
+      "n": 60
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "answerable",
+      "metric": "doc_recall@2",
+      "value": 0.5069,
+      "n": 60
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "answerable",
+      "metric": "recall@4",
+      "value": 0.3847,
+      "n": 60
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "answerable",
+      "metric": "complete@4",
+      "value": 0.0667,
+      "n": 60
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "answerable",
+      "metric": "recall_strict@4",
+      "value": 0.3847,
+      "n": 60
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "answerable",
+      "metric": "complete_strict@4",
+      "value": 0.0667,
+      "n": 60
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "answerable",
+      "metric": "doc_recall@4",
+      "value": 0.5556,
+      "n": 60
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "answerable",
+      "metric": "recall@6",
+      "value": 0.4514,
+      "n": 60
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "answerable",
+      "metric": "complete@6",
+      "value": 0.1167,
+      "n": 60
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "answerable",
+      "metric": "recall_strict@6",
+      "value": 0.4514,
+      "n": 60
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "answerable",
+      "metric": "complete_strict@6",
+      "value": 0.1167,
+      "n": 60
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "answerable",
+      "metric": "doc_recall@6",
+      "value": 0.6264,
+      "n": 60
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "answerable",
+      "metric": "recall@8",
+      "value": 0.5236,
+      "n": 60
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "answerable",
+      "metric": "complete@8",
+      "value": 0.1833,
+      "n": 60
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "answerable",
+      "metric": "recall_strict@8",
+      "value": 0.5236,
+      "n": 60
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "answerable",
+      "metric": "complete_strict@8",
+      "value": 0.1833,
+      "n": 60
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "answerable",
+      "metric": "doc_recall@8",
+      "value": 0.6736,
+      "n": 60
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "answerable",
+      "metric": "recall@10",
+      "value": 0.5472,
+      "n": 60
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "answerable",
+      "metric": "complete@10",
+      "value": 0.2,
+      "n": 60
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "answerable",
+      "metric": "recall_strict@10",
+      "value": 0.5472,
+      "n": 60
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "answerable",
+      "metric": "complete_strict@10",
+      "value": 0.2,
+      "n": 60
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "answerable",
+      "metric": "doc_recall@10",
+      "value": 0.6903,
+      "n": 60
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "inference_query",
+      "metric": "recall@2",
+      "value": 0.2917,
+      "n": 20
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "inference_query",
+      "metric": "complete@2",
+      "value": 0.0,
+      "n": 20
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "inference_query",
+      "metric": "recall_strict@2",
+      "value": 0.2917,
+      "n": 20
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "inference_query",
+      "metric": "complete_strict@2",
+      "value": 0.0,
+      "n": 20
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "inference_query",
+      "metric": "doc_recall@2",
+      "value": 0.5042,
+      "n": 20
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "inference_query",
+      "metric": "recall@4",
+      "value": 0.3542,
+      "n": 20
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "inference_query",
+      "metric": "complete@4",
+      "value": 0.05,
+      "n": 20
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "inference_query",
+      "metric": "recall_strict@4",
+      "value": 0.3542,
+      "n": 20
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "inference_query",
+      "metric": "complete_strict@4",
+      "value": 0.05,
+      "n": 20
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "inference_query",
+      "metric": "doc_recall@4",
+      "value": 0.575,
+      "n": 20
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "inference_query",
+      "metric": "recall@6",
+      "value": 0.4125,
+      "n": 20
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "inference_query",
+      "metric": "complete@6",
+      "value": 0.1,
+      "n": 20
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "inference_query",
+      "metric": "recall_strict@6",
+      "value": 0.4125,
+      "n": 20
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "inference_query",
+      "metric": "complete_strict@6",
+      "value": 0.1,
+      "n": 20
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "inference_query",
+      "metric": "doc_recall@6",
+      "value": 0.6125,
+      "n": 20
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "inference_query",
+      "metric": "recall@8",
+      "value": 0.4792,
+      "n": 20
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "inference_query",
+      "metric": "complete@8",
+      "value": 0.15,
+      "n": 20
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "inference_query",
+      "metric": "recall_strict@8",
+      "value": 0.4792,
+      "n": 20
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "inference_query",
+      "metric": "complete_strict@8",
+      "value": 0.15,
+      "n": 20
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "inference_query",
+      "metric": "doc_recall@8",
+      "value": 0.6542,
+      "n": 20
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "inference_query",
+      "metric": "recall@10",
+      "value": 0.5083,
+      "n": 20
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "inference_query",
+      "metric": "complete@10",
+      "value": 0.15,
+      "n": 20
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "inference_query",
+      "metric": "recall_strict@10",
+      "value": 0.5083,
+      "n": 20
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "inference_query",
+      "metric": "complete_strict@10",
+      "value": 0.15,
+      "n": 20
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "inference_query",
+      "metric": "doc_recall@10",
+      "value": 0.6542,
+      "n": 20
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "comparison_query",
+      "metric": "recall@2",
+      "value": 0.3667,
+      "n": 20
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "comparison_query",
+      "metric": "complete@2",
+      "value": 0.05,
+      "n": 20
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "comparison_query",
+      "metric": "recall_strict@2",
+      "value": 0.3667,
+      "n": 20
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "comparison_query",
+      "metric": "complete_strict@2",
+      "value": 0.05,
+      "n": 20
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "comparison_query",
+      "metric": "doc_recall@2",
+      "value": 0.5167,
+      "n": 20
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "comparison_query",
+      "metric": "recall@4",
+      "value": 0.3667,
+      "n": 20
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "comparison_query",
+      "metric": "complete@4",
+      "value": 0.05,
+      "n": 20
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "comparison_query",
+      "metric": "recall_strict@4",
+      "value": 0.3667,
+      "n": 20
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "comparison_query",
+      "metric": "complete_strict@4",
+      "value": 0.05,
+      "n": 20
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "comparison_query",
+      "metric": "doc_recall@4",
+      "value": 0.5417,
+      "n": 20
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "comparison_query",
+      "metric": "recall@6",
+      "value": 0.3917,
+      "n": 20
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "comparison_query",
+      "metric": "complete@6",
+      "value": 0.05,
+      "n": 20
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "comparison_query",
+      "metric": "recall_strict@6",
+      "value": 0.3917,
+      "n": 20
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "comparison_query",
+      "metric": "complete_strict@6",
+      "value": 0.05,
+      "n": 20
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "comparison_query",
+      "metric": "doc_recall@6",
+      "value": 0.5667,
+      "n": 20
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "comparison_query",
+      "metric": "recall@8",
+      "value": 0.4167,
+      "n": 20
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "comparison_query",
+      "metric": "complete@8",
+      "value": 0.05,
+      "n": 20
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "comparison_query",
+      "metric": "recall_strict@8",
+      "value": 0.4167,
+      "n": 20
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "comparison_query",
+      "metric": "complete_strict@8",
+      "value": 0.05,
+      "n": 20
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "comparison_query",
+      "metric": "doc_recall@8",
+      "value": 0.5667,
+      "n": 20
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "comparison_query",
+      "metric": "recall@10",
+      "value": 0.4417,
+      "n": 20
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "comparison_query",
+      "metric": "complete@10",
+      "value": 0.1,
+      "n": 20
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "comparison_query",
+      "metric": "recall_strict@10",
+      "value": 0.4417,
+      "n": 20
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "comparison_query",
+      "metric": "complete_strict@10",
+      "value": 0.1,
+      "n": 20
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "comparison_query",
+      "metric": "doc_recall@10",
+      "value": 0.6167,
+      "n": 20
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "temporal_query",
+      "metric": "recall@2",
+      "value": 0.3583,
+      "n": 20
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "temporal_query",
+      "metric": "complete@2",
+      "value": 0.0,
+      "n": 20
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "temporal_query",
+      "metric": "recall_strict@2",
+      "value": 0.3583,
+      "n": 20
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "temporal_query",
+      "metric": "complete_strict@2",
+      "value": 0.0,
+      "n": 20
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "temporal_query",
+      "metric": "doc_recall@2",
+      "value": 0.5,
+      "n": 20
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "temporal_query",
+      "metric": "recall@4",
+      "value": 0.4333,
+      "n": 20
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "temporal_query",
+      "metric": "complete@4",
+      "value": 0.1,
+      "n": 20
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "temporal_query",
+      "metric": "recall_strict@4",
+      "value": 0.4333,
+      "n": 20
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "temporal_query",
+      "metric": "complete_strict@4",
+      "value": 0.1,
+      "n": 20
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "temporal_query",
+      "metric": "doc_recall@4",
+      "value": 0.55,
+      "n": 20
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "temporal_query",
+      "metric": "recall@6",
+      "value": 0.55,
+      "n": 20
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "temporal_query",
+      "metric": "complete@6",
+      "value": 0.2,
+      "n": 20
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "temporal_query",
+      "metric": "recall_strict@6",
+      "value": 0.55,
+      "n": 20
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "temporal_query",
+      "metric": "complete_strict@6",
+      "value": 0.2,
+      "n": 20
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "temporal_query",
+      "metric": "doc_recall@6",
+      "value": 0.7,
+      "n": 20
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "temporal_query",
+      "metric": "recall@8",
+      "value": 0.675,
+      "n": 20
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "temporal_query",
+      "metric": "complete@8",
+      "value": 0.35,
+      "n": 20
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "temporal_query",
+      "metric": "recall_strict@8",
+      "value": 0.675,
+      "n": 20
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "temporal_query",
+      "metric": "complete_strict@8",
+      "value": 0.35,
+      "n": 20
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "temporal_query",
+      "metric": "doc_recall@8",
+      "value": 0.8,
+      "n": 20
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "temporal_query",
+      "metric": "recall@10",
+      "value": 0.6917,
+      "n": 20
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "temporal_query",
+      "metric": "complete@10",
+      "value": 0.35,
+      "n": 20
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "temporal_query",
+      "metric": "recall_strict@10",
+      "value": 0.6917,
+      "n": 20
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "temporal_query",
+      "metric": "complete_strict@10",
+      "value": 0.35,
+      "n": 20
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "temporal_query",
+      "metric": "doc_recall@10",
+      "value": 0.8,
+      "n": 20
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "all",
+      "metric": "accuracy",
+      "value": 0.575,
+      "n": 80
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "answerable",
+      "metric": "accuracy",
+      "value": 0.4333,
+      "n": 60
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "inference_query",
+      "metric": "accuracy",
+      "value": 0.7,
+      "n": 20
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "comparison_query",
+      "metric": "accuracy",
+      "value": 0.2,
+      "n": 20
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "temporal_query",
+      "metric": "accuracy",
+      "value": 0.4,
+      "n": 20
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "null_query",
+      "metric": "accuracy",
+      "value": 1.0,
+      "n": 20
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "complete_retrieval",
+      "metric": "accuracy",
+      "value": 0.7273,
+      "n": 11
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "incomplete_retrieval",
+      "metric": "accuracy",
+      "value": 0.3673,
+      "n": 49
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "unanswerable",
+      "metric": "null_abstention_recall",
+      "value": 1.0,
+      "n": 20
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "answerable",
+      "metric": "false_abstention_rate",
+      "value": 0.5667,
+      "n": 60
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "all",
+      "metric": "abstention_precision",
+      "value": 0.3704,
+      "n": 54
+    },
+    {
+      "system": "baseline",
+      "split": "dev",
+      "scope": "all",
+      "metric": "abstention_f1",
+      "value": 0.5405,
+      "n": 80
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "answerable",
+      "metric": "recall@2",
+      "value": 0.5653,
+      "n": 60
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "answerable",
+      "metric": "complete@2",
+      "value": 0.3667,
+      "n": 60
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "answerable",
+      "metric": "recall_strict@2",
+      "value": 0.5653,
+      "n": 60
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "answerable",
+      "metric": "complete_strict@2",
+      "value": 0.3667,
+      "n": 60
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "answerable",
+      "metric": "doc_recall@2",
+      "value": 0.8306,
+      "n": 60
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "answerable",
+      "metric": "recall@4",
+      "value": 0.7167,
+      "n": 60
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "answerable",
+      "metric": "complete@4",
+      "value": 0.5167,
+      "n": 60
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "answerable",
+      "metric": "recall_strict@4",
+      "value": 0.7167,
+      "n": 60
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "answerable",
+      "metric": "complete_strict@4",
+      "value": 0.5167,
+      "n": 60
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "answerable",
+      "metric": "doc_recall@4",
+      "value": 0.9042,
+      "n": 60
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "answerable",
+      "metric": "recall@6",
+      "value": 0.8069,
+      "n": 60
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "answerable",
+      "metric": "complete@6",
+      "value": 0.65,
+      "n": 60
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "answerable",
+      "metric": "recall_strict@6",
+      "value": 0.8069,
+      "n": 60
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "answerable",
+      "metric": "complete_strict@6",
+      "value": 0.65,
+      "n": 60
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "answerable",
+      "metric": "doc_recall@6",
+      "value": 0.9375,
+      "n": 60
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "answerable",
+      "metric": "recall@8",
+      "value": 0.8569,
+      "n": 60
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "answerable",
+      "metric": "complete@8",
+      "value": 0.7,
+      "n": 60
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "answerable",
+      "metric": "recall_strict@8",
+      "value": 0.8569,
+      "n": 60
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "answerable",
+      "metric": "complete_strict@8",
+      "value": 0.7,
+      "n": 60
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "answerable",
+      "metric": "doc_recall@8",
+      "value": 0.9542,
+      "n": 60
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "answerable",
+      "metric": "recall@10",
+      "value": 0.8569,
+      "n": 60
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "answerable",
+      "metric": "complete@10",
+      "value": 0.7,
+      "n": 60
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "answerable",
+      "metric": "recall_strict@10",
+      "value": 0.8569,
+      "n": 60
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "answerable",
+      "metric": "complete_strict@10",
+      "value": 0.7,
+      "n": 60
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "answerable",
+      "metric": "doc_recall@10",
+      "value": 0.9583,
+      "n": 60
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "inference_query",
+      "metric": "recall@2",
+      "value": 0.4542,
+      "n": 20
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "inference_query",
+      "metric": "complete@2",
+      "value": 0.15,
+      "n": 20
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "inference_query",
+      "metric": "recall_strict@2",
+      "value": 0.4542,
+      "n": 20
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "inference_query",
+      "metric": "complete_strict@2",
+      "value": 0.15,
+      "n": 20
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "inference_query",
+      "metric": "doc_recall@2",
+      "value": 0.725,
+      "n": 20
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "inference_query",
+      "metric": "recall@4",
+      "value": 0.725,
+      "n": 20
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "inference_query",
+      "metric": "complete@4",
+      "value": 0.45,
+      "n": 20
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "inference_query",
+      "metric": "recall_strict@4",
+      "value": 0.725,
+      "n": 20
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "inference_query",
+      "metric": "complete_strict@4",
+      "value": 0.45,
+      "n": 20
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "inference_query",
+      "metric": "doc_recall@4",
+      "value": 0.9042,
+      "n": 20
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "inference_query",
+      "metric": "recall@6",
+      "value": 0.8208,
+      "n": 20
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "inference_query",
+      "metric": "complete@6",
+      "value": 0.6,
+      "n": 20
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "inference_query",
+      "metric": "recall_strict@6",
+      "value": 0.8208,
+      "n": 20
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "inference_query",
+      "metric": "complete_strict@6",
+      "value": 0.6,
+      "n": 20
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "inference_query",
+      "metric": "doc_recall@6",
+      "value": 0.9292,
+      "n": 20
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "inference_query",
+      "metric": "recall@8",
+      "value": 0.8458,
+      "n": 20
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "inference_query",
+      "metric": "complete@8",
+      "value": 0.65,
+      "n": 20
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "inference_query",
+      "metric": "recall_strict@8",
+      "value": 0.8458,
+      "n": 20
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "inference_query",
+      "metric": "complete_strict@8",
+      "value": 0.65,
+      "n": 20
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "inference_query",
+      "metric": "doc_recall@8",
+      "value": 0.9292,
+      "n": 20
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "inference_query",
+      "metric": "recall@10",
+      "value": 0.8458,
+      "n": 20
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "inference_query",
+      "metric": "complete@10",
+      "value": 0.65,
+      "n": 20
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "inference_query",
+      "metric": "recall_strict@10",
+      "value": 0.8458,
+      "n": 20
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "inference_query",
+      "metric": "complete_strict@10",
+      "value": 0.65,
+      "n": 20
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "inference_query",
+      "metric": "doc_recall@10",
+      "value": 0.9417,
+      "n": 20
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "comparison_query",
+      "metric": "recall@2",
+      "value": 0.7417,
+      "n": 20
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "comparison_query",
+      "metric": "complete@2",
+      "value": 0.65,
+      "n": 20
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "comparison_query",
+      "metric": "recall_strict@2",
+      "value": 0.7417,
+      "n": 20
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "comparison_query",
+      "metric": "complete_strict@2",
+      "value": 0.65,
+      "n": 20
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "comparison_query",
+      "metric": "doc_recall@2",
+      "value": 0.9167,
+      "n": 20
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "comparison_query",
+      "metric": "recall@4",
+      "value": 0.7833,
+      "n": 20
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "comparison_query",
+      "metric": "complete@4",
+      "value": 0.65,
+      "n": 20
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "comparison_query",
+      "metric": "recall_strict@4",
+      "value": 0.7833,
+      "n": 20
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "comparison_query",
+      "metric": "complete_strict@4",
+      "value": 0.65,
+      "n": 20
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "comparison_query",
+      "metric": "doc_recall@4",
+      "value": 0.9333,
+      "n": 20
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "comparison_query",
+      "metric": "recall@6",
+      "value": 0.8333,
+      "n": 20
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "comparison_query",
+      "metric": "complete@6",
+      "value": 0.7,
+      "n": 20
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "comparison_query",
+      "metric": "recall_strict@6",
+      "value": 0.8333,
+      "n": 20
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "comparison_query",
+      "metric": "complete_strict@6",
+      "value": 0.7,
+      "n": 20
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "comparison_query",
+      "metric": "doc_recall@6",
+      "value": 0.9833,
+      "n": 20
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "comparison_query",
+      "metric": "recall@8",
+      "value": 0.8833,
+      "n": 20
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "comparison_query",
+      "metric": "complete@8",
+      "value": 0.75,
+      "n": 20
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "comparison_query",
+      "metric": "recall_strict@8",
+      "value": 0.8833,
+      "n": 20
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "comparison_query",
+      "metric": "complete_strict@8",
+      "value": 0.75,
+      "n": 20
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "comparison_query",
+      "metric": "doc_recall@8",
+      "value": 0.9833,
+      "n": 20
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "comparison_query",
+      "metric": "recall@10",
+      "value": 0.8833,
+      "n": 20
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "comparison_query",
+      "metric": "complete@10",
+      "value": 0.75,
+      "n": 20
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "comparison_query",
+      "metric": "recall_strict@10",
+      "value": 0.8833,
+      "n": 20
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "comparison_query",
+      "metric": "complete_strict@10",
+      "value": 0.75,
+      "n": 20
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "comparison_query",
+      "metric": "doc_recall@10",
+      "value": 0.9833,
+      "n": 20
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "temporal_query",
+      "metric": "recall@2",
+      "value": 0.5,
+      "n": 20
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "temporal_query",
+      "metric": "complete@2",
+      "value": 0.3,
+      "n": 20
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "temporal_query",
+      "metric": "recall_strict@2",
+      "value": 0.5,
+      "n": 20
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "temporal_query",
+      "metric": "complete_strict@2",
+      "value": 0.3,
+      "n": 20
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "temporal_query",
+      "metric": "doc_recall@2",
+      "value": 0.85,
+      "n": 20
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "temporal_query",
+      "metric": "recall@4",
+      "value": 0.6417,
+      "n": 20
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "temporal_query",
+      "metric": "complete@4",
+      "value": 0.45,
+      "n": 20
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "temporal_query",
+      "metric": "recall_strict@4",
+      "value": 0.6417,
+      "n": 20
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "temporal_query",
+      "metric": "complete_strict@4",
+      "value": 0.45,
+      "n": 20
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "temporal_query",
+      "metric": "doc_recall@4",
+      "value": 0.875,
+      "n": 20
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "temporal_query",
+      "metric": "recall@6",
+      "value": 0.7667,
+      "n": 20
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "temporal_query",
+      "metric": "complete@6",
+      "value": 0.65,
+      "n": 20
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "temporal_query",
+      "metric": "recall_strict@6",
+      "value": 0.7667,
+      "n": 20
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "temporal_query",
+      "metric": "complete_strict@6",
+      "value": 0.65,
+      "n": 20
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "temporal_query",
+      "metric": "doc_recall@6",
+      "value": 0.9,
+      "n": 20
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "temporal_query",
+      "metric": "recall@8",
+      "value": 0.8417,
+      "n": 20
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "temporal_query",
+      "metric": "complete@8",
+      "value": 0.7,
+      "n": 20
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "temporal_query",
+      "metric": "recall_strict@8",
+      "value": 0.8417,
+      "n": 20
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "temporal_query",
+      "metric": "complete_strict@8",
+      "value": 0.7,
+      "n": 20
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "temporal_query",
+      "metric": "doc_recall@8",
+      "value": 0.95,
+      "n": 20
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "temporal_query",
+      "metric": "recall@10",
+      "value": 0.8417,
+      "n": 20
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "temporal_query",
+      "metric": "complete@10",
+      "value": 0.7,
+      "n": 20
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "temporal_query",
+      "metric": "recall_strict@10",
+      "value": 0.8417,
+      "n": 20
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "temporal_query",
+      "metric": "complete_strict@10",
+      "value": 0.7,
+      "n": 20
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "temporal_query",
+      "metric": "doc_recall@10",
+      "value": 0.95,
+      "n": 20
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "all",
+      "metric": "accuracy",
+      "value": 0.875,
+      "n": 80
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "answerable",
+      "metric": "accuracy",
+      "value": 0.8333,
+      "n": 60
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "inference_query",
+      "metric": "accuracy",
+      "value": 1.0,
+      "n": 20
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "comparison_query",
+      "metric": "accuracy",
+      "value": 0.95,
+      "n": 20
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "temporal_query",
+      "metric": "accuracy",
+      "value": 0.55,
+      "n": 20
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "null_query",
+      "metric": "accuracy",
+      "value": 1.0,
+      "n": 20
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "complete_retrieval",
+      "metric": "accuracy",
+      "value": 0.8571,
+      "n": 42
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "incomplete_retrieval",
+      "metric": "accuracy",
+      "value": 0.7778,
+      "n": 18
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "unanswerable",
+      "metric": "null_abstention_recall",
+      "value": 1.0,
+      "n": 20
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "answerable",
+      "metric": "false_abstention_rate",
+      "value": 0.15,
+      "n": 60
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "all",
+      "metric": "abstention_precision",
+      "value": 0.6897,
+      "n": 29
+    },
+    {
+      "system": "improved",
+      "split": "dev",
+      "scope": "all",
+      "metric": "abstention_f1",
+      "value": 0.8163,
+      "n": 80
+    }
+  ]
+}
