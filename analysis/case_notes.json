@@ -1,0 +1,52 @@
+[
+  {
+    "qid": "q1636",
+    "headline": "One article takes all eight context slots",
+    "cause": "Both first-stage retrievers find both passages (the Yardbarker sentence is BM25 rank 3, fused rank 16), so the loss happens at selection. The re-ranker scores each chunk against the whole two-part question. Chunks of the New York Times Bedard profile match the first clause closely and all score high; the Yardbarker sentence matches only the second clause and falls to rank 49. With no notion of coverage, the top 8 is eight chunks of one document, so the second half of the comparison cannot be checked and the model abstains. Given both passages it answers correctly. Re-ranked against its own sub-question instead, the missed passage moves to rank 1."
+  },
+  {
+    "qid": "q2454",
+    "headline": "Second clause demoted by whole-question re-ranking",
+    "cause": "The Polygon passage about Preacher is found by the first stage (BM25 rank 10, fused rank 22) but re-ranked to 47. Seven of the eight slots go to the FOX News article, whose wording the question quotes at length ('faith', 'God', 'America's future'). The Polygon sentence shares little vocabulary with the question as a whole. This is selection failure, not an indexing or embedding failure: the model answers correctly when both passages are supplied. Re-ranked against its sub-question, the Polygon passage moves from 47 to rank 1."
+  },
+  {
+    "qid": "q0033",
+    "headline": "Bridge-entity question: the easy clause crowds out the others",
+    "cause": "The question describes one company through two articles. The third-quarter profitability clause matches the Q3 earnings article, which fills seven slots. The lawsuit article that carries three of the four evidence sentences is ranked 2 by BM25 and 4 after fusion for its first sentence, yet the re-ranker pushes it to rank 23. The model sees only half the description and abstains, although it identifies the company when given the passages. Under sub-query re-ranking the three lawsuit sentences rank 1 or 2."
+  },
+  {
+    "qid": "q2431",
+    "headline": "Retrieval failure on top of a generation weakness",
+    "cause": "All eight slots hold chunks of the Liam Paro article; the Andy Murray sentence is at final rank 14 (fused rank 8). That alone forces the abstention. The oracle diagnostic shows a second, independent problem: even with both sentences the model abstains, apparently because judging whether two ranking stories are 'consistent' needs an inference that no excerpt states; the strict 'otherwise say insufficient' instruction may discourage it (not tested). Fixing retrieval alone is therefore not expected to be sufficient for this question. (Under a sub-query the Murray passage ranks 1.)"
+  },
+  {
+    "qid": "q2377",
+    "headline": "Right documents, wrong passages",
+    "cause": "Both required articles are in the context, but not the two sentences with the contract figures. Both are long live-update trackers that discuss many players and rumours. The question asks about contract value in general terms, and the re-ranker prefers chunks about Ohtani's free agency broadly over the passage holding the record figure (final rank 25). The $42 million sentence does not itself name Gurriel, and its chunk mentions him only briefly before moving on to an unrelated item about another player, so it matches the whole question weakly (BM25 48, dense 65, outside the 50 re-ranker candidates). Sub-queries recover the Gurriel passage (rank 2) but not the Ohtani one (rank 16)."
+  },
+  {
+    "qid": "q1572",
+    "headline": "First-stage miss: topic words dominate a three-article question",
+    "cause": "The Guardian and Sky Sports passages are about a match result and injury checks. The question only describes them abstractly ('match outcomes', 'player fitness concerns') and spends most of its words on Chelsea's U.S. expansion. Their passages rank 51 and 27 in BM25 and outside the dense top 100, so they never reach the 50 re-ranker candidates, while the New York Times article fills all eight slots. The embedding and the term statistics are both dominated by the first clause of the compound query. Sub-queries lift the two missed passages to ranks 4 and 1."
+  },
+  {
+    "qid": "q2278",
+    "headline": "Chunk boundary separates the entity from its fact",
+    "cause": "In the TechCrunch weekly article the sentence introducing Synapse ('Banking-as-a-service startup Synapse confirmed…', character 7492) ends the previous chunk. The chunk holding the evidence starts at character 7574 and refers only to 'The San Francisco-based company' and its CEO, so the word Synapse never appears in it. It is absent from the BM25, dense and fused lists altogether. This is a preprocessing failure (lost coreference), compounded by the long TechCrunch layoffs list taking all eight slots. The annotated evidence is also a June figure (18%) rather than the October layoff the question refers to. A probe (results/case_probes.json) supports this cause: when the oracle chunk is extended back to include the Synapse sentence, the model changes from 'Insufficient information' to the correct answer, 'Larger'."
+  },
+  {
+    "qid": "q2290",
+    "headline": "Same-day ordering: time dropped in preprocessing, and refusal persists without that",
+    "cause": "Both evidence passages are retrieved, so this is a generation-stage failure. The question asks whether Polygon recommended games after The Verge's gift-card suggestion. Both articles are dated 24 December 2023; Polygon was published at 15:00 UTC and The Verge at 19:15 UTC, which explains the ground truth 'no'. The chunk header keeps only the date, so the order cannot be determined from the context: a real preprocessing defect. A probe (results/case_probes.json) shows it is not the whole explanation: with full timestamps restored in the oracle passages the model still answers 'Insufficient information'. The model therefore also fails to carry out the timestamp comparison under the current prompt, or reads the loosely worded 'after' differently."
+  },
+  {
+    "qid": "q0871",
+    "headline": "False abstention despite complete evidence",
+    "cause": "Both redemption sentences are in the context (final ranks 1 and 8): both cards allow statement credits, so nothing 'changed'. The question is badly formed ('changed between the Amex card … or the Fifth Third card') and asks for a comparison that no excerpt states explicitly. The model refuses instead of comparing the two statements; the instruction to reply 'Insufficient information' when in doubt may contribute (not tested). The oracle diagnostic reproduces the refusal, which rules out distracting context as the cause."
+  },
+  {
+    "qid": "q1102",
+    "headline": "Annotated evidence does not match the question",
+    "cause": "The second annotated sentence ('When you see a total, such as 210.5 in a basketball game…') explains how to read an over/under bet. It says nothing about oddsmakers using new data and analytics, which is what the question attributes to the 1 November article. No query-based retriever can be expected to rank it: it is absent from all first-stage lists. The model also abstains with the oracle passages. This is a dataset annotation problem and bounds the achievable completeness."
+  }
+]
