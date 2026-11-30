@@ -1,0 +1,57 @@
+{
+  "n_documents": 609,
+  "n_questions_total": 2556,
+  "n_dev": 80,
+  "n_eval": 240,
+  "shared_question_ids": 0,
+  "shared_evidence_sentences": 0,
+  "dev_evidence_docs": 108,
+  "eval_evidence_docs": 193,
+  "shared_evidence_docs": 25,
+  "per_type": {
+    "inference_query": {
+      "dataset": 816,
+      "dev": 20,
+      "eval": 60,
+      "eval_by_evidence_count": {
+        "2": 8,
+        "3": 23,
+        "4": 29
+      },
+      "remaining": 756,
+      "dev_eligible": 65
+    },
+    "comparison_query": {
+      "dataset": 856,
+      "dev": 20,
+      "eval": 60,
+      "eval_by_evidence_count": {
+        "2": 46,
+        "3": 14
+      },
+      "remaining": 796,
+      "dev_eligible": 407
+    },
+    "temporal_query": {
+      "dataset": 583,
+      "dev": 20,
+      "eval": 60,
+      "eval_by_evidence_count": {
+        "2": 33,
+        "3": 27
+      },
+      "remaining": 523,
+      "dev_eligible": 183
+    },
+    "null_query": {
+      "dataset": 301,
+      "dev": 20,
+      "eval": 60,
+      "eval_by_evidence_count": {
+        "0": 60
+      },
+      "remaining": 241,
+      "dev_eligible": 241
+    }
+  }
+}
